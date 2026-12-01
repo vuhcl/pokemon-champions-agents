@@ -1,6 +1,6 @@
 {
-  "last_check_at": "2026-11-17T00:26:27.978828Z",
-  "usage_munchstats_generated_at": "2026-11-07T17:46:08.000Z",
+  "last_check_at": "2026-12-01T07:13:41.249417Z",
+  "usage_munchstats_generated_at": "2026-11-18T21:46:13.000Z",
   "usage_path": "data/usage/champions-reg-mc.ingame_doubles.v1.json",
   "last_outcome": "pr_opened",
   "note": "B6 persist (#243\u2013#249 Task B + pre-existing drift). Critic cleared with attribution change_reasons."
