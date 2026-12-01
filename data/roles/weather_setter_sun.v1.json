@@ -1,7 +1,7 @@
 {
   "category": "weather_setter",
   "condition": "Sun",
-  "built_at": "2026-10-20T20:06:34.280006+00:00",
+  "built_at": "2026-12-01T07:13:47.159191+00:00",
   "sub_criteria": {
     "kind": "weather_setter",
     "condition": "Sun",
