@@ -1,7 +1,7 @@
 {
   "category": "trick_room_setter",
   "condition": "",
-  "built_at": "2026-10-20T20:06:34.284451+00:00",
+  "built_at": "2026-12-01T07:13:47.161371+00:00",
   "sub_criteria": {
     "kind": "trick_room_setter",
     "condition": "",
@@ -46,6 +46,7 @@
       "Malamar",
       "Malamar-Mega",
       "Medicham",
+      "Mr. Mime",
       "Mr. Rime",
       "Musharna",
       "Reuniclus",
@@ -61,19 +62,19 @@
     "membership requires Trick Room set% \u2265 22.5 (self-protection and Showdown-discount do not waive the floor)",
     "membership requires bulk (HP+Def+SpD) \u2265 210, waived for one-hit absorption (Disguise / Ice Face)",
     "tiers grade self-provided cover of the shared Fake Out / Taunt exposure: ability flinch denial > Ghost Fake Out immunity or Taunt immunity > none",
-    "Showdown attribution (Gallade/Gallade-Mega): mega usage_pct=0.166 base=1.236; stone-heuristic fallback unused",
-    "Showdown attribution (Malamar/Malamar-Mega): mega usage_pct=0.346 base=0.300; stone-heuristic fallback unused",
     "Showdown attribution (Chandelure/Chandelure-Mega): mega usage_pct=0.312 base=0.419; stone-heuristic fallback unused",
-    "Showdown attribution (Audino/Audino-Mega): mega usage_pct=0.107 base=0.179; stone-heuristic fallback unused",
-    "Showdown attribution (Chimecho/Chimecho-Mega): mega usage_pct=0.133 base=0.000; stone-heuristic fallback unused",
+    "Showdown attribution (Gardevoir/Gardevoir-Mega): mega usage_pct=8.968 base=0.217; stone-heuristic fallback unused",
+    "Showdown attribution (Slowbro/Slowbro-Mega): mega usage_pct=0.381 base=0.063; stone-heuristic fallback unused",
     "Showdown attribution (Banette/Banette-Mega): mega usage_pct=0.106 base=0.000; stone-heuristic fallback unused",
-    "Showdown attribution (Starmie/Starmie-Mega): mega usage_pct=0.508 base=0.048; stone-heuristic fallback unused",
     "Showdown attribution (Medicham/Medicham-Mega): mega usage_pct=0.053 base=0.077; stone-heuristic fallback unused",
     "Showdown attribution (Delphox/Delphox-Mega): mega usage_pct=3.032 base=0.243; stone-heuristic fallback unused",
-    "Showdown attribution (Gardevoir/Gardevoir-Mega): mega usage_pct=8.968 base=0.217; stone-heuristic fallback unused",
-    "Showdown attribution (Alakazam/Alakazam-Mega): mega usage_pct=0.987 base=0.247; stone-heuristic fallback unused",
+    "Showdown attribution (Malamar/Malamar-Mega): mega usage_pct=0.346 base=0.300; stone-heuristic fallback unused",
+    "Showdown attribution (Audino/Audino-Mega): mega usage_pct=0.107 base=0.179; stone-heuristic fallback unused",
+    "Showdown attribution (Starmie/Starmie-Mega): mega usage_pct=0.508 base=0.048; stone-heuristic fallback unused",
+    "Showdown attribution (Chimecho/Chimecho-Mega): mega usage_pct=0.133 base=0.000; stone-heuristic fallback unused",
     "Showdown attribution (Gengar/Gengar-Mega): mega usage_pct=4.754 base=0.227; stone-heuristic fallback unused",
-    "Showdown attribution (Slowbro/Slowbro-Mega): mega usage_pct=0.381 base=0.063; stone-heuristic fallback unused"
+    "Showdown attribution (Gallade/Gallade-Mega): mega usage_pct=0.166 base=1.236; stone-heuristic fallback unused",
+    "Showdown attribution (Alakazam/Alakazam-Mega): mega usage_pct=0.987 base=0.247; stone-heuristic fallback unused"
   ],
   "candidates": [
     {
@@ -1196,6 +1197,57 @@
       "excellence_basis": "ghost_fakeout_immunity"
     },
     {
+      "species": "Mr. Mime",
+      "species_id": "mrmime",
+      "tier": "Acceptable",
+      "delivery_class": "move_trick_room",
+      "mechanism": "Trick Room",
+      "criteria_notes": {
+        "delivery": "move-only delivery at fixed -7 priority; identical for every candidate",
+        "execution": "bulk HP/Def/SpD=40/65/120; no self-provided protection \u2014 depends on a teammate to cover Fake Out / Taunt",
+        "secondary_role": "Encore, Light Screen, Reflect, Helping Hand",
+        "usage_proven": "True",
+        "usage_source": "champions",
+        "verified_secondary": "True",
+        "excellent_secondary": "True",
+        "reinforce_class": "none",
+        "self_protection": "none",
+        "bulk": "225",
+        "attribution": "none"
+      },
+      "claimed_traits": [
+        {
+          "name": "Trick Room",
+          "criterion": "delivery",
+          "purpose_claimed": "invert turn order for the side"
+        },
+        {
+          "name": "Encore",
+          "criterion": "secondary_role",
+          "purpose_claimed": "other-directed support stacking"
+        },
+        {
+          "name": "Light Screen",
+          "criterion": "secondary_role",
+          "purpose_claimed": "other-directed support stacking"
+        },
+        {
+          "name": "Reflect",
+          "criterion": "secondary_role",
+          "purpose_claimed": "other-directed support stacking"
+        },
+        {
+          "name": "Helping Hand",
+          "criterion": "secondary_role",
+          "purpose_claimed": "other-directed support stacking"
+        }
+      ],
+      "reasoning": "Trick Room clears Acceptable (basis=unprotected, usage_proven=True, self_protection=none).",
+      "change_reason": null,
+      "reinforce_class": "none",
+      "excellence_basis": "unprotected"
+    },
+    {
       "species": "Mr. Rime",
       "species_id": "mrrime",
       "tier": "Acceptable",
@@ -1885,12 +1937,6 @@
     {
       "species": "Meowstic-M-Mega",
       "species_id": "meowsticmmega",
-      "reason": "Trick Room learnset but Trick Room set% below 22.5",
-      "change_reason": null
-    },
-    {
-      "species": "Mr. Mime",
-      "species_id": "mrmime",
       "reason": "Trick Room learnset but Trick Room set% below 22.5",
       "change_reason": null
     },
