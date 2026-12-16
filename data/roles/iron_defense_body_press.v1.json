@@ -1,7 +1,7 @@
 {
   "category": "iron_defense_body_press",
   "condition": "",
-  "built_at": "2026-10-20T20:06:34.303295+00:00",
+  "built_at": "2026-12-16T07:45:48.600151+00:00",
   "sub_criteria": {
     "kind": "def_payoff_setup",
     "condition": "",
@@ -16,57 +16,59 @@
     ],
     "Good": [
       "Metagross-Mega",
+      "Tyranitar",
       "Skarmory-Mega",
-      "Sandaconda",
       "Kommo-o",
-      "Torterra",
-      "Avalugg-Hisui",
-      "Falinks-Mega",
       "Torkoal",
-      "Forretress",
+      "Sandaconda",
+      "Torterra",
       "Chesnaught",
+      "Falinks-Mega",
+      "Avalugg",
       "Tyranitar-Mega",
       "Rhyperior",
-      "Cofagrigus",
-      "Garganacl",
-      "Avalugg",
       "Bastiodon",
+      "Cofagrigus",
       "Orthworm",
+      "Garganacl",
       "Steelix-Mega",
-      "Slowbro-Mega",
+      "Corviknight",
       "Aggron-Mega",
+      "Slowbro-Mega",
+      "Forretress",
       "Runerigus"
     ],
     "Acceptable": [
-      "Tyranitar",
+      "Appletun",
       "Slowbro-Galar",
-      "Corviknight",
-      "Mudsdale",
-      "Steelix"
+      "Steelix",
+      "Avalugg-Hisui",
+      "Mudsdale"
     ]
   },
   "notes": [
     "learnset conjunction irondefense \u2229 bodypress; admit iff the same usage row lists both (Champions row if present, else Showdown)",
     "Champions offline does not confirm ID+BP co-listing; Showdown-admitted field may be demoted at critic",
     "ID+BP dual-purpose split: high-offense members \u2260 high-bulk-crossing members; sort-only, no promote/demote threshold",
-    "threat_panel=showdown>=4.52%/15game n=36 pair=top1-partner (Rillaboom/Miracle Seed+Sneasler/White Herb, Sneasler/White Herb+Rillaboom/Miracle Seed, Incineroar/Sitrus Berry+Rillaboom/Miracle Seed, Salamence-Mega/Salamencite+Rillaboom/Miracle Seed, Indeedee-F/Rocky Helmet+Sneasler/White Herb, Kingambit/Chople Berry+Sneasler/White Herb, Golisopod-Mega/Golisopite+Pelipper/Focus Sash, Basculegion/Choice Scarf+Sneasler/White Herb, Farigiraf/Sitrus Berry+Rillaboom/Miracle Seed, Gholdengo/Life Orb+Rillaboom/Miracle Seed, Pelipper/Focus Sash+Golisopod-Mega/Golisopite, Archaludon/Leftovers+Pelipper/Focus Sash, Milotic/Leftovers+Sneasler/White Herb, Raichu-Mega-Y/Raichunite Y+Rillaboom/Miracle Seed, Arcanine-Hisui/Focus Sash+Rillaboom/Miracle Seed, Charizard-Mega-Y/Charizardite Y+Garchomp/Life Orb, Gardevoir-Mega/Gardevoirite+Sneasler/White Herb, Whimsicott/Focus Sash+Basculegion/Choice Scarf, Sinistcha/Sitrus Berry+Incineroar/Sitrus Berry, Floette-Mega/Floettite+Rillaboom/Miracle Seed, Volcarona/Rocky Helmet+Rillaboom/Miracle Seed, Sylveon/Fairy Feather+Rillaboom/Miracle Seed, Garchomp/Life Orb+Charizard-Mega-Y/Charizardite Y, Garchomp-Mega-Z/Garchompite Z+Sneasler/White Herb, Indeedee/Choice Scarf+Sneasler/White Herb, Tyranitar-Mega/Tyranitarite+Excadrill/Focus Sash, Armarouge/Life Orb+Indeedee-F/Rocky Helmet, Politoed/Sitrus Berry+Golisopod-Mega/Golisopite, Staraptor-Mega/Staraptite+Kingambit/Chople Berry, Metagross-Mega/Metagrossite+Salamence-Mega/Salamencite, Excadrill/Focus Sash+Tyranitar-Mega/Tyranitarite, Torkoal/Charcoal+Indeedee-F/Rocky Helmet, Grimmsnarl/Light Clay+Pelipper/Focus Sash, Lucario-Mega-Z/Lucarionite Z+Rillaboom/Miracle Seed, Gengar-Mega/Gengarite+Incineroar/Sitrus Berry, Froslass-Mega/Froslassite+Sneasler/White Herb)",
+    "threat_panel=showdown>=4.52%/15game n=36 pair=top1-partner (Rillaboom/Assault Vest+Sneasler/White Herb, Sneasler/White Herb+Rillaboom/Assault Vest, Incineroar/Sitrus Berry+Rillaboom/Assault Vest, Salamence-Mega/Salamencite+Rillaboom/Assault Vest, Indeedee-F/Rocky Helmet+Sneasler/White Herb, Kingambit/Life Orb+Sneasler/White Herb, Golisopod-Mega/Golisopite+Pelipper/Focus Sash, Basculegion/Choice Scarf+Sneasler/White Herb, Farigiraf/Sitrus Berry+Rillaboom/Assault Vest, Gholdengo/Choice Specs+Rillaboom/Assault Vest, Pelipper/Focus Sash+Golisopod-Mega/Golisopite, Archaludon/Assault Vest+Pelipper/Focus Sash, Milotic/Leftovers+Sneasler/White Herb, Raichu-Mega-Y/Raichunite Y+Rillaboom/Assault Vest, Arcanine-Hisui/Focus Sash+Rillaboom/Assault Vest, Charizard-Mega-Y/Charizardite Y+Garchomp/Life Orb, Gardevoir-Mega/Gardevoirite+Sneasler/White Herb, Whimsicott/Focus Sash+Basculegion/Choice Scarf, Sinistcha/Sitrus Berry+Incineroar/Sitrus Berry, Floette-Mega/Floettite+Rillaboom/Assault Vest, Volcarona/Leftovers+Rillaboom/Assault Vest, Sylveon/Fairy Feather+Rillaboom/Assault Vest, Garchomp/Life Orb+Charizard-Mega-Y/Charizardite Y, Garchomp-Mega-Z/Garchompite Z+Sneasler/White Herb, Indeedee/Choice Scarf+Sneasler/White Herb, Tyranitar-Mega/Tyranitarite+Excadrill/Focus Sash, Armarouge/Weakness Policy+Indeedee-F/Rocky Helmet, Politoed/Sitrus Berry+Golisopod-Mega/Golisopite, Staraptor-Mega/Staraptite+Kingambit/Life Orb, Metagross-Mega/Metagrossite+Salamence-Mega/Salamencite, Excadrill/Focus Sash+Tyranitar-Mega/Tyranitarite, Torkoal/Charcoal+Indeedee-F/Rocky Helmet, Grimmsnarl/Light Clay+Pelipper/Focus Sash, Lucario-Mega-Z/Lucarionite Z+Rillaboom/Assault Vest, Gengar-Mega/Gengarite+Incineroar/Sitrus Berry, Froslass-Mega/Froslassite+Sneasler/White Herb)",
     "threat_panel_builds=cbd-first; showdown only for mega/base gap or missing CBD",
     "payoff_fallback=per-defender on type immunity (usage then learnset, STAB-then-corrected-BP); skip only if all candidate moves zero",
     "bulk_crossings=incoming Physical after candidate Def+2; KO bins from damageRange[-1]/HP; OHKO\u2192not-OHKO and 2HKO\u21923HKO+; immunity excluded from n_relevant",
     "within-tier sort by bulk_crossings; no promotion threshold (gap does not map onto any single candidate)",
-    "Showdown attribution (Golurk/Golurk-Mega): mega usage_pct=0.270 base=0.038; stone-heuristic fallback unused",
-    "Showdown attribution (Steelix/Steelix-Mega): mega usage_pct=0.251 base=0.051; stone-heuristic fallback unused",
-    "Showdown attribution (Falinks/Falinks-Mega): mega usage_pct=0.073 base=0.000; stone-heuristic fallback unused",
-    "Showdown attribution (Chesnaught/Chesnaught-Mega): mega usage_pct=0.260 base=0.076; stone-heuristic fallback unused",
-    "Showdown attribution (Aggron/Aggron-Mega): mega usage_pct=0.354 base=0.010; stone-heuristic fallback unused",
-    "Showdown attribution (Skarmory/Skarmory-Mega): mega usage_pct=0.406 base=0.030; stone-heuristic fallback unused",
     "Showdown attribution (Blastoise/Blastoise-Mega): mega usage_pct=2.737 base=0.107; stone-heuristic fallback unused",
-    "Showdown attribution (Metagross/Metagross-Mega): mega usage_pct=6.135 base=0.294; stone-heuristic fallback unused",
-    "Showdown attribution (Crabominable/Crabominable-Mega): mega usage_pct=0.506 base=0.021; stone-heuristic fallback unused",
     "Showdown attribution (Tyranitar/Tyranitar-Mega): mega usage_pct=6.729 base=2.244; stone-heuristic fallback unused",
     "Showdown attribution (Slowbro/Slowbro-Mega): mega usage_pct=0.381 base=0.063; stone-heuristic fallback unused",
-    "Excellent damage floor = 2nd-highest post-ID \u00d7 0.95 \u2192 0.843 (top: Chesnaught-Mega=0.913, Steelix=0.887)",
-    "Acceptable floor = Excellent floor \u00d7 0.7 \u2192 0.590",
+    "Showdown attribution (Metagross/Metagross-Mega): mega usage_pct=6.135 base=0.294; stone-heuristic fallback unused",
+    "Showdown attribution (Steelix/Steelix-Mega): mega usage_pct=0.251 base=0.051; stone-heuristic fallback unused",
+    "Showdown attribution (Falinks/Falinks-Mega): mega usage_pct=0.073 base=0.000; stone-heuristic fallback unused",
+    "Showdown attribution (Skarmory/Skarmory-Mega): mega usage_pct=0.406 base=0.030; stone-heuristic fallback unused",
+    "Showdown attribution (Crabominable/Crabominable-Mega): mega usage_pct=0.506 base=0.021; stone-heuristic fallback unused",
+    "Showdown attribution (Aggron/Aggron-Mega): mega usage_pct=0.354 base=0.010; stone-heuristic fallback unused",
+    "Showdown attribution (Chesnaught/Chesnaught-Mega): mega usage_pct=0.260 base=0.076; stone-heuristic fallback unused",
+    "Showdown attribution (Golurk/Golurk-Mega): mega usage_pct=0.270 base=0.038; stone-heuristic fallback unused",
+    "2 admitted candidate(s) scored 0 vs panel (Fighting immunity likely); panel not swapped",
+    "Excellent damage floor = 2nd-highest post-ID \u00d7 0.95 \u2192 0.849 (top: Chesnaught-Mega=0.933, Steelix=0.893)",
+    "Acceptable floor = Excellent floor \u00d7 0.7 \u2192 0.594",
     "sweep_ohko + sweep_2hko vs panel (ID+BP OHKO clumps; 2HKO+ is the spreading axis); survive_hp n_surv=0 \u2192 n/a; display only \u2014 sort stays bulk_crossings"
   ],
   "candidates": [
@@ -78,17 +80,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.913 unboosted=0.598 delta=0.315 floor=0.843 bulk_crossings=3/24",
+        "execution": "post_id=0.933 unboosted=0.627 delta=0.306 floor=0.849 bulk_crossings=3/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Wood Hammer\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Wood Hammer\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Chesnaught-Mega",
-        "damage_score": "0.913",
-        "bulk_crossings": "3/24",
-        "sweep_ohko": "16/36",
-        "sweep_2hko": "31/36",
-        "survive_n": "19",
+        "damage_score": "0.933",
+        "bulk_crossings": "3/23",
+        "sweep_ohko": "15/32",
+        "sweep_2hko": "28/32",
+        "survive_n": "18",
         "survive_hp_mean": "0.78",
-        "survive_hp_min": "0.20"
+        "survive_hp_min": "0.20",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -99,10 +102,10 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.913 (delta 0.315); Body Press\u00d731; Wood Hammer\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=3/24"
+          "purpose_claimed": "Body Press post-ID 0.933 (delta 0.306); Body Press\u00d728; Wood Hammer\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=3/23"
         }
       ],
-      "reasoning": "Excellent: post-ID 0.913 delta=0.315 (floor 0.843); bulk_crossings=3/24",
+      "reasoning": "Excellent: post-ID 0.933 delta=0.306 (floor 0.849); bulk_crossings=3/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "calc_body_press"
@@ -115,17 +118,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.796 unboosted=0.489 delta=0.307 floor=0.843 bulk_crossings=11/24",
+        "execution": "post_id=0.812 unboosted=0.522 delta=0.290 floor=0.849 bulk_crossings=11/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Meteor Mash\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Meteor Mash\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Metagross-Mega",
-        "damage_score": "0.796",
-        "bulk_crossings": "11/24",
-        "sweep_ohko": "10/36",
-        "sweep_2hko": "28/36",
+        "damage_score": "0.812",
+        "bulk_crossings": "11/23",
+        "sweep_ohko": "9/32",
+        "sweep_2hko": "26/32",
         "survive_n": "13",
         "survive_hp_mean": "0.79",
-        "survive_hp_min": "0.54"
+        "survive_hp_min": "0.54",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -136,11 +140,49 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.796 (delta 0.307); Body Press\u00d731; Meteor Mash\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=11/24"
+          "purpose_claimed": "Body Press post-ID 0.812 (delta 0.290); Body Press\u00d728; Meteor Mash\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=11/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.796 delta=0.307 (floor 0.843); bulk_crossings=11/24",
+      "reasoning": "Good: post-ID 0.812 delta=0.290 (floor 0.849); bulk_crossings=11/23",
       "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_body_press"
+    },
+    {
+      "species": "Tyranitar",
+      "species_id": "tyranitar",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.615 unboosted=0.330 delta=0.285 floor=0.849 bulk_crossings=11/23",
+        "payoff_move": "Body Press",
+        "payoff_coverage": "Body Press\u00d728; Stone Edge\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Tyranitar",
+        "damage_score": "0.615",
+        "bulk_crossings": "11/23",
+        "sweep_ohko": "7/32",
+        "sweep_2hko": "16/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.68",
+        "survive_hp_min": "0.29",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press + coverage",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.615 (delta 0.285); Body Press\u00d728; Stone Edge\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=11/23"
+        }
+      ],
+      "reasoning": "Good: post-ID 0.615 delta=0.285 (floor 0.849); bulk_crossings=11/23",
+      "change_reason": "def-payoff re-eval / tier 'Acceptable' \u2192 'Good' (score=0.615)",
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
     },
@@ -152,17 +194,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.618 unboosted=0.356 delta=0.262 floor=0.843 bulk_crossings=10/24",
+        "execution": "post_id=0.653 unboosted=0.379 delta=0.273 floor=0.849 bulk_crossings=10/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Brave Bird\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Brave Bird\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Skarmory-Mega",
-        "damage_score": "0.618",
-        "bulk_crossings": "10/24",
-        "sweep_ohko": "5/36",
-        "sweep_2hko": "19/36",
+        "damage_score": "0.653",
+        "bulk_crossings": "10/23",
+        "sweep_ohko": "6/32",
+        "sweep_2hko": "17/32",
         "survive_n": "13",
         "survive_hp_mean": "0.70",
-        "survive_hp_min": "0.48"
+        "survive_hp_min": "0.48",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -173,47 +216,10 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.618 (delta 0.262); Body Press\u00d731; Brave Bird\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=10/24"
+          "purpose_claimed": "Body Press post-ID 0.653 (delta 0.273); Body Press\u00d728; Brave Bird\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=10/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.618 delta=0.262 (floor 0.843); bulk_crossings=10/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_body_press"
-    },
-    {
-      "species": "Sandaconda",
-      "species_id": "sandaconda",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.617 unboosted=0.320 delta=0.297 floor=0.843 bulk_crossings=10/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Sandaconda",
-        "damage_score": "0.617",
-        "bulk_crossings": "10/24",
-        "sweep_ohko": "6/36",
-        "sweep_2hko": "17/36",
-        "survive_n": "17",
-        "survive_hp_mean": "0.75",
-        "survive_hp_min": "0.44"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.617 (delta 0.297); Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=10/24"
-        }
-      ],
-      "reasoning": "Good: post-ID 0.617 delta=0.297 (floor 0.843); bulk_crossings=10/24",
+      "reasoning": "Good: post-ID 0.653 delta=0.273 (floor 0.849); bulk_crossings=10/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -226,17 +232,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.768 unboosted=0.432 delta=0.337 floor=0.843 bulk_crossings=9/24",
+        "execution": "post_id=0.785 unboosted=0.460 delta=0.325 floor=0.849 bulk_crossings=9/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Dragon Claw\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Dragon Claw\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Kommo-o",
-        "damage_score": "0.768",
-        "bulk_crossings": "9/24",
-        "sweep_ohko": "9/36",
-        "sweep_2hko": "28/36",
+        "damage_score": "0.785",
+        "bulk_crossings": "9/23",
+        "sweep_ohko": "8/32",
+        "sweep_2hko": "26/32",
         "survive_n": "15",
         "survive_hp_mean": "0.71",
-        "survive_hp_min": "0.33"
+        "survive_hp_min": "0.33",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -247,121 +254,10 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.768 (delta 0.337); Body Press\u00d731; Dragon Claw\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=9/24"
+          "purpose_claimed": "Body Press post-ID 0.785 (delta 0.325); Body Press\u00d728; Dragon Claw\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=9/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.768 delta=0.337 (floor 0.843); bulk_crossings=9/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_body_press"
-    },
-    {
-      "species": "Torterra",
-      "species_id": "torterra",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.731 unboosted=0.429 delta=0.301 floor=0.843 bulk_crossings=9/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Headlong Rush\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Torterra",
-        "damage_score": "0.731",
-        "bulk_crossings": "9/24",
-        "sweep_ohko": "11/36",
-        "sweep_2hko": "25/36",
-        "survive_n": "18",
-        "survive_hp_mean": "0.80",
-        "survive_hp_min": "0.49"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.731 (delta 0.301); Body Press\u00d731; Headlong Rush\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=9/24"
-        }
-      ],
-      "reasoning": "Good: post-ID 0.731 delta=0.301 (floor 0.843); bulk_crossings=9/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_body_press"
-    },
-    {
-      "species": "Avalugg-Hisui",
-      "species_id": "avalugghisui",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.710 unboosted=0.259 delta=0.451 floor=0.843 bulk_crossings=9/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Mountain Gale\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Avalugg-Hisui",
-        "damage_score": "0.710",
-        "bulk_crossings": "9/24",
-        "sweep_ohko": "9/36",
-        "sweep_2hko": "26/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.69",
-        "survive_hp_min": "0.16"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.710 (delta 0.451); Body Press\u00d731; Mountain Gale\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=9/24"
-        }
-      ],
-      "reasoning": "Good: post-ID 0.710 delta=0.451 (floor 0.843); bulk_crossings=9/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_body_press"
-    },
-    {
-      "species": "Falinks-Mega",
-      "species_id": "falinksmega",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.765 unboosted=0.413 delta=0.352 floor=0.843 bulk_crossings=8/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Megahorn\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Falinks-Mega",
-        "damage_score": "0.765",
-        "bulk_crossings": "8/24",
-        "sweep_ohko": "11/36",
-        "sweep_2hko": "27/36",
-        "survive_n": "14",
-        "survive_hp_mean": "0.73",
-        "survive_hp_min": "0.32"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.765 (delta 0.352); Body Press\u00d731; Megahorn\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=8/24"
-        }
-      ],
-      "reasoning": "Good: post-ID 0.765 delta=0.352 (floor 0.843); bulk_crossings=8/24",
+      "reasoning": "Good: post-ID 0.785 delta=0.325 (floor 0.849); bulk_crossings=9/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -374,17 +270,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.692 unboosted=0.411 delta=0.281 floor=0.843 bulk_crossings=8/24",
+        "execution": "post_id=0.700 unboosted=0.416 delta=0.283 floor=0.849 bulk_crossings=9/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Flare Blitz\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Flare Blitz\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Torkoal",
-        "damage_score": "0.692",
-        "bulk_crossings": "8/24",
-        "sweep_ohko": "9/36",
-        "sweep_2hko": "23/36",
-        "survive_n": "22",
+        "damage_score": "0.700",
+        "bulk_crossings": "9/23",
+        "sweep_ohko": "9/32",
+        "sweep_2hko": "20/32",
+        "survive_n": "21",
         "survive_hp_mean": "0.75",
-        "survive_hp_min": "0.39"
+        "survive_hp_min": "0.39",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -395,33 +292,34 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.692 (delta 0.281); Body Press\u00d731; Flare Blitz\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=8/24"
+          "purpose_claimed": "Body Press post-ID 0.700 (delta 0.283); Body Press\u00d728; Flare Blitz\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=9/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.692 delta=0.281 (floor 0.843); bulk_crossings=8/24",
+      "reasoning": "Good: post-ID 0.700 delta=0.283 (floor 0.849); bulk_crossings=9/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
     },
     {
-      "species": "Forretress",
-      "species_id": "forretress",
+      "species": "Sandaconda",
+      "species_id": "sandaconda",
       "tier": "Good",
       "delivery_class": "move_setup",
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.630 unboosted=0.335 delta=0.296 floor=0.843 bulk_crossings=8/24",
+        "execution": "post_id=0.634 unboosted=0.348 delta=0.286 floor=0.849 bulk_crossings=9/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Iron Head\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Forretress",
-        "damage_score": "0.630",
-        "bulk_crossings": "8/24",
-        "sweep_ohko": "7/36",
-        "sweep_2hko": "20/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.76",
-        "survive_hp_min": "0.21"
+        "payoff_coverage": "Body Press\u00d728; Earthquake\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Sandaconda",
+        "damage_score": "0.634",
+        "bulk_crossings": "9/23",
+        "sweep_ohko": "7/32",
+        "sweep_2hko": "15/32",
+        "survive_n": "17",
+        "survive_hp_mean": "0.75",
+        "survive_hp_min": "0.44",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -432,10 +330,48 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.630 (delta 0.296); Body Press\u00d731; Iron Head\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=8/24"
+          "purpose_claimed": "Body Press post-ID 0.634 (delta 0.286); Body Press\u00d728; Earthquake\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=9/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.630 delta=0.296 (floor 0.843); bulk_crossings=8/24",
+      "reasoning": "Good: post-ID 0.634 delta=0.286 (floor 0.849); bulk_crossings=9/23",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_body_press"
+    },
+    {
+      "species": "Torterra",
+      "species_id": "torterra",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.617 unboosted=0.320 delta=0.297 floor=0.849 bulk_crossings=9/23",
+        "payoff_move": "Body Press",
+        "payoff_coverage": "Body Press\u00d728; Headlong Rush\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Torterra",
+        "damage_score": "0.617",
+        "bulk_crossings": "9/23",
+        "sweep_ohko": "7/32",
+        "sweep_2hko": "15/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.78",
+        "survive_hp_min": "0.43",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press + coverage",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.617 (delta 0.297); Body Press\u00d728; Headlong Rush\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=9/23"
+        }
+      ],
+      "reasoning": "Good: post-ID 0.617 delta=0.297 (floor 0.849); bulk_crossings=9/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -448,17 +384,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.778 unboosted=0.440 delta=0.339 floor=0.843 bulk_crossings=7/24",
+        "execution": "post_id=0.794 unboosted=0.468 delta=0.326 floor=0.849 bulk_crossings=7/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Wood Hammer\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Wood Hammer\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Chesnaught",
-        "damage_score": "0.778",
-        "bulk_crossings": "7/24",
-        "sweep_ohko": "10/36",
-        "sweep_2hko": "28/36",
+        "damage_score": "0.794",
+        "bulk_crossings": "7/23",
+        "sweep_ohko": "9/32",
+        "sweep_2hko": "26/32",
         "survive_n": "17",
         "survive_hp_mean": "0.77",
-        "survive_hp_min": "0.17"
+        "survive_hp_min": "0.17",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -469,33 +406,34 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.778 (delta 0.339); Body Press\u00d731; Wood Hammer\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=7/24"
+          "purpose_claimed": "Body Press post-ID 0.794 (delta 0.326); Body Press\u00d728; Wood Hammer\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=7/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.778 delta=0.339 (floor 0.843); bulk_crossings=7/24",
+      "reasoning": "Good: post-ID 0.794 delta=0.326 (floor 0.849); bulk_crossings=7/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
     },
     {
-      "species": "Tyranitar-Mega",
-      "species_id": "tyranitarmega",
+      "species": "Falinks-Mega",
+      "species_id": "falinksmega",
       "tier": "Good",
       "delivery_class": "move_setup",
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.653 unboosted=0.376 delta=0.277 floor=0.843 bulk_crossings=7/24",
+        "execution": "post_id=0.782 unboosted=0.408 delta=0.374 floor=0.849 bulk_crossings=7/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Stone Edge\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Tyranitar-Mega",
-        "damage_score": "0.653",
-        "bulk_crossings": "7/24",
-        "sweep_ohko": "8/36",
-        "sweep_2hko": "23/36",
-        "survive_n": "15",
-        "survive_hp_mean": "0.76",
-        "survive_hp_min": "0.32"
+        "payoff_coverage": "Body Press\u00d728; Megahorn\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Falinks-Mega",
+        "damage_score": "0.782",
+        "bulk_crossings": "7/23",
+        "sweep_ohko": "10/32",
+        "sweep_2hko": "25/32",
+        "survive_n": "14",
+        "survive_hp_mean": "0.73",
+        "survive_hp_min": "0.32",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -506,121 +444,10 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.653 (delta 0.277); Body Press\u00d731; Stone Edge\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=7/24"
+          "purpose_claimed": "Body Press post-ID 0.782 (delta 0.374); Body Press\u00d728; Megahorn\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=7/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.653 delta=0.277 (floor 0.843); bulk_crossings=7/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_body_press"
-    },
-    {
-      "species": "Rhyperior",
-      "species_id": "rhyperior",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.778 unboosted=0.441 delta=0.337 floor=0.843 bulk_crossings=6/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Rhyperior",
-        "damage_score": "0.778",
-        "bulk_crossings": "6/24",
-        "sweep_ohko": "11/36",
-        "sweep_2hko": "28/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.79",
-        "survive_hp_min": "0.15"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.778 (delta 0.337); Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=6/24"
-        }
-      ],
-      "reasoning": "Good: post-ID 0.778 delta=0.337 (floor 0.843); bulk_crossings=6/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_body_press"
-    },
-    {
-      "species": "Cofagrigus",
-      "species_id": "cofagrigus",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.666 unboosted=0.386 delta=0.280 floor=0.843 bulk_crossings=6/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Poltergeist\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Cofagrigus",
-        "damage_score": "0.666",
-        "bulk_crossings": "6/24",
-        "sweep_ohko": "7/36",
-        "sweep_2hko": "23/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.79",
-        "survive_hp_min": "0.18"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.666 (delta 0.280); Body Press\u00d731; Poltergeist\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=6/24"
-        }
-      ],
-      "reasoning": "Good: post-ID 0.666 delta=0.280 (floor 0.843); bulk_crossings=6/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_body_press"
-    },
-    {
-      "species": "Garganacl",
-      "species_id": "garganacl",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.619 unboosted=0.354 delta=0.265 floor=0.843 bulk_crossings=6/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Stone Edge\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Garganacl",
-        "damage_score": "0.619",
-        "bulk_crossings": "6/24",
-        "sweep_ohko": "7/36",
-        "sweep_2hko": "18/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.75",
-        "survive_hp_min": "0.39"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.619 (delta 0.265); Body Press\u00d731; Stone Edge\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=6/24"
-        }
-      ],
-      "reasoning": "Good: post-ID 0.619 delta=0.265 (floor 0.843); bulk_crossings=6/24",
+      "reasoning": "Good: post-ID 0.782 delta=0.374 (floor 0.849); bulk_crossings=7/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -633,17 +460,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.669 unboosted=0.328 delta=0.341 floor=0.843 bulk_crossings=5/24",
+        "execution": "post_id=0.683 unboosted=0.342 delta=0.341 floor=0.849 bulk_crossings=7/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Icicle Crash\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Icicle Crash\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Avalugg",
-        "damage_score": "0.669",
-        "bulk_crossings": "5/24",
-        "sweep_ohko": "9/36",
-        "sweep_2hko": "26/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.83",
-        "survive_hp_min": "0.66"
+        "damage_score": "0.683",
+        "bulk_crossings": "7/23",
+        "sweep_ohko": "8/32",
+        "sweep_2hko": "24/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.80",
+        "survive_hp_min": "0.60",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -654,10 +482,86 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.669 (delta 0.341); Body Press\u00d731; Icicle Crash\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=5/24"
+          "purpose_claimed": "Body Press post-ID 0.683 (delta 0.341); Body Press\u00d728; Icicle Crash\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=7/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.669 delta=0.341 (floor 0.843); bulk_crossings=5/24",
+      "reasoning": "Good: post-ID 0.683 delta=0.341 (floor 0.849); bulk_crossings=7/23",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_body_press"
+    },
+    {
+      "species": "Tyranitar-Mega",
+      "species_id": "tyranitarmega",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.677 unboosted=0.410 delta=0.267 floor=0.849 bulk_crossings=6/23",
+        "payoff_move": "Body Press",
+        "payoff_coverage": "Body Press\u00d728; Stone Edge\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Tyranitar-Mega",
+        "damage_score": "0.677",
+        "bulk_crossings": "6/23",
+        "sweep_ohko": "9/32",
+        "sweep_2hko": "21/32",
+        "survive_n": "15",
+        "survive_hp_mean": "0.76",
+        "survive_hp_min": "0.32",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press + coverage",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.677 (delta 0.267); Body Press\u00d728; Stone Edge\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=6/23"
+        }
+      ],
+      "reasoning": "Good: post-ID 0.677 delta=0.267 (floor 0.849); bulk_crossings=6/23",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_body_press"
+    },
+    {
+      "species": "Rhyperior",
+      "species_id": "rhyperior",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.776 unboosted=0.480 delta=0.297 floor=0.849 bulk_crossings=5/23",
+        "payoff_move": "Body Press",
+        "payoff_coverage": "Body Press\u00d728; Earthquake\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Rhyperior",
+        "damage_score": "0.776",
+        "bulk_crossings": "5/23",
+        "sweep_ohko": "9/32",
+        "sweep_2hko": "25/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.82",
+        "survive_hp_min": "0.63",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press + coverage",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.776 (delta 0.297); Body Press\u00d728; Earthquake\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=5/23"
+        }
+      ],
+      "reasoning": "Good: post-ID 0.776 delta=0.297 (floor 0.849); bulk_crossings=5/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -670,17 +574,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.668 unboosted=0.362 delta=0.306 floor=0.843 bulk_crossings=5/24",
+        "execution": "post_id=0.691 unboosted=0.390 delta=0.302 floor=0.849 bulk_crossings=5/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Iron Tail\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Iron Tail\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Bastiodon",
-        "damage_score": "0.668",
-        "bulk_crossings": "5/24",
-        "sweep_ohko": "9/36",
-        "sweep_2hko": "23/36",
-        "survive_n": "19",
+        "damage_score": "0.691",
+        "bulk_crossings": "5/23",
+        "sweep_ohko": "8/32",
+        "sweep_2hko": "21/32",
+        "survive_n": "18",
         "survive_hp_mean": "0.75",
-        "survive_hp_min": "0.19"
+        "survive_hp_min": "0.19",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -691,10 +596,48 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.668 (delta 0.306); Body Press\u00d731; Iron Tail\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=5/24"
+          "purpose_claimed": "Body Press post-ID 0.691 (delta 0.302); Body Press\u00d728; Iron Tail\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=5/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.668 delta=0.306 (floor 0.843); bulk_crossings=5/24",
+      "reasoning": "Good: post-ID 0.691 delta=0.302 (floor 0.849); bulk_crossings=5/23",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_body_press"
+    },
+    {
+      "species": "Cofagrigus",
+      "species_id": "cofagrigus",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.686 unboosted=0.405 delta=0.281 floor=0.849 bulk_crossings=5/23",
+        "payoff_move": "Body Press",
+        "payoff_coverage": "Body Press\u00d728; Poltergeist\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Cofagrigus",
+        "damage_score": "0.686",
+        "bulk_crossings": "5/23",
+        "sweep_ohko": "8/32",
+        "sweep_2hko": "20/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.79",
+        "survive_hp_min": "0.18",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press + coverage",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.686 (delta 0.281); Body Press\u00d728; Poltergeist\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=5/23"
+        }
+      ],
+      "reasoning": "Good: post-ID 0.686 delta=0.281 (floor 0.849); bulk_crossings=5/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -707,17 +650,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.629 unboosted=0.327 delta=0.302 floor=0.843 bulk_crossings=5/24",
+        "execution": "post_id=0.656 unboosted=0.372 delta=0.284 floor=0.849 bulk_crossings=5/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Iron Tail\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Iron Tail\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Orthworm",
-        "damage_score": "0.629",
-        "bulk_crossings": "5/24",
-        "sweep_ohko": "8/36",
-        "sweep_2hko": "21/36",
+        "damage_score": "0.656",
+        "bulk_crossings": "5/23",
+        "sweep_ohko": "9/32",
+        "sweep_2hko": "19/32",
         "survive_n": "17",
-        "survive_hp_mean": "0.84",
-        "survive_hp_min": "0.56"
+        "survive_hp_mean": "0.81",
+        "survive_hp_min": "0.49",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -728,10 +672,48 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.629 (delta 0.302); Body Press\u00d731; Iron Tail\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=5/24"
+          "purpose_claimed": "Body Press post-ID 0.656 (delta 0.284); Body Press\u00d728; Iron Tail\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=5/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.629 delta=0.302 (floor 0.843); bulk_crossings=5/24",
+      "reasoning": "Good: post-ID 0.656 delta=0.284 (floor 0.849); bulk_crossings=5/23",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_body_press"
+    },
+    {
+      "species": "Garganacl",
+      "species_id": "garganacl",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.651 unboosted=0.382 delta=0.269 floor=0.849 bulk_crossings=5/23",
+        "payoff_move": "Body Press",
+        "payoff_coverage": "Body Press\u00d728; Stone Edge\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Garganacl",
+        "damage_score": "0.651",
+        "bulk_crossings": "5/23",
+        "sweep_ohko": "8/32",
+        "sweep_2hko": "18/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.77",
+        "survive_hp_min": "0.48",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press + coverage",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.651 (delta 0.269); Body Press\u00d728; Stone Edge\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=5/23"
+        }
+      ],
+      "reasoning": "Good: post-ID 0.651 delta=0.269 (floor 0.849); bulk_crossings=5/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -744,17 +726,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.822 unboosted=0.516 delta=0.307 floor=0.843 bulk_crossings=4/24",
+        "execution": "post_id=0.825 unboosted=0.533 delta=0.292 floor=0.849 bulk_crossings=4/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Earthquake\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Steelix-Mega",
-        "damage_score": "0.822",
-        "bulk_crossings": "4/24",
-        "sweep_ohko": "12/36",
-        "sweep_2hko": "30/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.85",
-        "survive_hp_min": "0.63"
+        "damage_score": "0.825",
+        "bulk_crossings": "4/23",
+        "sweep_ohko": "11/32",
+        "sweep_2hko": "27/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.86",
+        "survive_hp_min": "0.63",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -765,10 +748,86 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.822 (delta 0.307); Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=4/24"
+          "purpose_claimed": "Body Press post-ID 0.825 (delta 0.292); Body Press\u00d728; Earthquake\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=4/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.822 delta=0.307 (floor 0.843); bulk_crossings=4/24",
+      "reasoning": "Good: post-ID 0.825 delta=0.292 (floor 0.849); bulk_crossings=4/23",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_body_press"
+    },
+    {
+      "species": "Corviknight",
+      "species_id": "corviknight",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.604 unboosted=0.341 delta=0.264 floor=0.849 bulk_crossings=4/23",
+        "payoff_move": "Body Press",
+        "payoff_coverage": "Body Press\u00d728; Brave Bird\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Corviknight",
+        "damage_score": "0.604",
+        "bulk_crossings": "4/23",
+        "sweep_ohko": "6/32",
+        "sweep_2hko": "16/32",
+        "survive_n": "17",
+        "survive_hp_mean": "0.81",
+        "survive_hp_min": "0.46",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press + coverage",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.604 (delta 0.264); Body Press\u00d728; Brave Bird\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=4/23"
+        }
+      ],
+      "reasoning": "Good: post-ID 0.604 delta=0.264 (floor 0.849); bulk_crossings=4/23",
+      "change_reason": "def-payoff re-eval / tier 'Acceptable' \u2192 'Good' (score=0.604)",
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_body_press"
+    },
+    {
+      "species": "Aggron-Mega",
+      "species_id": "aggronmega",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.821 unboosted=0.553 delta=0.268 floor=0.849 bulk_crossings=3/23",
+        "payoff_move": "Body Press",
+        "payoff_coverage": "Body Press\u00d728; Iron Tail\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Aggron-Mega",
+        "damage_score": "0.821",
+        "bulk_crossings": "3/23",
+        "sweep_ohko": "11/32",
+        "sweep_2hko": "27/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.87",
+        "survive_hp_min": "0.71",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press + coverage",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.821 (delta 0.268); Body Press\u00d728; Iron Tail\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=3/23"
+        }
+      ],
+      "reasoning": "Good: post-ID 0.821 delta=0.268 (floor 0.849); bulk_crossings=3/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -781,17 +840,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.696 unboosted=0.364 delta=0.332 floor=0.843 bulk_crossings=4/24",
+        "execution": "post_id=0.712 unboosted=0.403 delta=0.310 floor=0.849 bulk_crossings=3/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Liquidation\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Liquidation\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Slowbro-Mega",
-        "damage_score": "0.696",
-        "bulk_crossings": "4/24",
-        "sweep_ohko": "9/36",
-        "sweep_2hko": "24/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.83",
-        "survive_hp_min": "0.39"
+        "damage_score": "0.712",
+        "bulk_crossings": "3/23",
+        "sweep_ohko": "8/32",
+        "sweep_2hko": "22/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.85",
+        "survive_hp_min": "0.39",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -802,33 +862,34 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.696 (delta 0.332); Body Press\u00d731; Liquidation\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=4/24"
+          "purpose_claimed": "Body Press post-ID 0.712 (delta 0.310); Body Press\u00d728; Liquidation\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=3/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.696 delta=0.332 (floor 0.843); bulk_crossings=4/24",
+      "reasoning": "Good: post-ID 0.712 delta=0.310 (floor 0.849); bulk_crossings=3/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
     },
     {
-      "species": "Aggron-Mega",
-      "species_id": "aggronmega",
+      "species": "Forretress",
+      "species_id": "forretress",
       "tier": "Good",
       "delivery_class": "move_setup",
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.803 unboosted=0.518 delta=0.285 floor=0.843 bulk_crossings=3/24",
+        "execution": "post_id=0.659 unboosted=0.344 delta=0.316 floor=0.849 bulk_crossings=3/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Iron Tail\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Aggron-Mega",
-        "damage_score": "0.803",
-        "bulk_crossings": "3/24",
-        "sweep_ohko": "12/36",
-        "sweep_2hko": "29/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.87",
-        "survive_hp_min": "0.71"
+        "payoff_coverage": "Body Press\u00d728; Iron Head\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Forretress",
+        "damage_score": "0.659",
+        "bulk_crossings": "3/23",
+        "sweep_ohko": "8/32",
+        "sweep_2hko": "18/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.84",
+        "survive_hp_min": "0.52",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -839,10 +900,10 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.803 (delta 0.285); Body Press\u00d731; Iron Tail\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=3/24"
+          "purpose_claimed": "Body Press post-ID 0.659 (delta 0.316); Body Press\u00d728; Iron Head\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=3/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.803 delta=0.285 (floor 0.843); bulk_crossings=3/24",
+      "reasoning": "Good: post-ID 0.659 delta=0.316 (floor 0.849); bulk_crossings=3/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
@@ -855,17 +916,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.714 unboosted=0.362 delta=0.352 floor=0.843 bulk_crossings=3/24",
+        "execution": "post_id=0.730 unboosted=0.368 delta=0.362 floor=0.849 bulk_crossings=2/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Poltergeist\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Poltergeist\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Runerigus",
-        "damage_score": "0.714",
-        "bulk_crossings": "3/24",
-        "sweep_ohko": "10/36",
-        "sweep_2hko": "24/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.82",
-        "survive_hp_min": "0.30"
+        "damage_score": "0.730",
+        "bulk_crossings": "2/23",
+        "sweep_ohko": "11/32",
+        "sweep_2hko": "21/32",
+        "survive_n": "18",
+        "survive_hp_mean": "0.84",
+        "survive_hp_min": "0.30",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -876,33 +938,34 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.714 (delta 0.352); Body Press\u00d731; Poltergeist\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=3/24"
+          "purpose_claimed": "Body Press post-ID 0.730 (delta 0.362); Body Press\u00d728; Poltergeist\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=2/23"
         }
       ],
-      "reasoning": "Good: post-ID 0.714 delta=0.352 (floor 0.843); bulk_crossings=3/24",
+      "reasoning": "Good: post-ID 0.730 delta=0.362 (floor 0.849); bulk_crossings=2/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_body_press"
     },
     {
-      "species": "Tyranitar",
-      "species_id": "tyranitar",
+      "species": "Appletun",
+      "species_id": "appletun",
       "tier": "Acceptable",
       "delivery_class": "move_setup",
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.581 unboosted=0.303 delta=0.278 floor=0.843 bulk_crossings=12/24",
+        "execution": "post_id=0.508 unboosted=0.247 delta=0.262 floor=0.849 bulk_crossings=12/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Stone Edge\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Tyranitar",
-        "damage_score": "0.581",
-        "bulk_crossings": "12/24",
-        "sweep_ohko": "6/36",
-        "sweep_2hko": "18/36",
+        "payoff_coverage": "Body Press\u00d728; Seed Bomb\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "calc_species": "Appletun",
+        "damage_score": "0.508",
+        "bulk_crossings": "12/23",
+        "sweep_ohko": "4/32",
+        "sweep_2hko": "9/32",
         "survive_n": "18",
-        "survive_hp_mean": "0.68",
-        "survive_hp_min": "0.29"
+        "survive_hp_mean": "0.72",
+        "survive_hp_min": "0.34",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -913,10 +976,10 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.581 (delta 0.278); Body Press\u00d731; Stone Edge\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=12/24"
+          "purpose_claimed": "Body Press post-ID 0.508 (delta 0.262); Body Press\u00d728; Seed Bomb\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=12/23"
         }
       ],
-      "reasoning": "Acceptable: post-ID 0.581 delta=0.278 (floor 0.843); bulk_crossings=12/24",
+      "reasoning": "Acceptable: post-ID 0.508 delta=0.262 (floor 0.849); bulk_crossings=12/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "acceptable_calc_body_press"
@@ -929,54 +992,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.494 unboosted=0.263 delta=0.231 floor=0.843 bulk_crossings=10/24",
+        "execution": "post_id=0.525 unboosted=0.281 delta=0.244 floor=0.849 bulk_crossings=10/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Gunk Shot\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); Zen Headbutt\u00d71 (Gholdengo)",
+        "payoff_coverage": "Body Press\u00d728; Gunk Shot\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Slowbro-Galar",
-        "damage_score": "0.494",
-        "bulk_crossings": "10/24",
-        "sweep_ohko": "5/36",
-        "sweep_2hko": "12/36",
-        "survive_n": "18",
-        "survive_hp_mean": "0.79",
-        "survive_hp_min": "0.49"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.494 (delta 0.231); Body Press\u00d731; Gunk Shot\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); Zen Headbutt\u00d71 (Gholdengo); bulk_crossings=10/24"
-        }
-      ],
-      "reasoning": "Acceptable: post-ID 0.494 delta=0.231 (floor 0.843); bulk_crossings=10/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "acceptable_calc_body_press"
-    },
-    {
-      "species": "Corviknight",
-      "species_id": "corviknight",
-      "tier": "Acceptable",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.570 unboosted=0.300 delta=0.270 floor=0.843 bulk_crossings=8/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Brave Bird\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Corviknight",
-        "damage_score": "0.570",
-        "bulk_crossings": "8/24",
-        "sweep_ohko": "5/36",
-        "sweep_2hko": "17/36",
+        "damage_score": "0.525",
+        "bulk_crossings": "10/23",
+        "sweep_ohko": "6/32",
+        "sweep_2hko": "11/32",
         "survive_n": "17",
-        "survive_hp_mean": "0.76",
-        "survive_hp_min": "0.34"
+        "survive_hp_mean": "0.79",
+        "survive_hp_min": "0.49",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -987,47 +1014,10 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.570 (delta 0.270); Body Press\u00d731; Brave Bird\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=8/24"
+          "purpose_claimed": "Body Press post-ID 0.525 (delta 0.244); Body Press\u00d728; Gunk Shot\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=10/23"
         }
       ],
-      "reasoning": "Acceptable: post-ID 0.570 delta=0.270 (floor 0.843); bulk_crossings=8/24",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "acceptable_calc_body_press"
-    },
-    {
-      "species": "Mudsdale",
-      "species_id": "mudsdale",
-      "tier": "Acceptable",
-      "delivery_class": "move_setup",
-      "mechanism": "Iron Defense+Body Press",
-      "criteria_notes": {
-        "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.565 unboosted=0.334 delta=0.231 floor=0.843 bulk_crossings=7/24",
-        "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
-        "calc_species": "Mudsdale",
-        "damage_score": "0.565",
-        "bulk_crossings": "7/24",
-        "sweep_ohko": "6/36",
-        "sweep_2hko": "16/36",
-        "survive_n": "19",
-        "survive_hp_mean": "0.76",
-        "survive_hp_min": "0.24"
-      },
-      "claimed_traits": [
-        {
-          "name": "Iron Defense",
-          "criterion": "delivery",
-          "purpose_claimed": "+2 Def via irondefense"
-        },
-        {
-          "name": "Body Press + coverage",
-          "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.565 (delta 0.231); Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=7/24"
-        }
-      ],
-      "reasoning": "Acceptable: post-ID 0.565 delta=0.231 (floor 0.843); bulk_crossings=7/24",
+      "reasoning": "Acceptable: post-ID 0.525 delta=0.244 (floor 0.849); bulk_crossings=10/23",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "acceptable_calc_body_press"
@@ -1040,17 +1030,18 @@
       "mechanism": "Iron Defense+Body Press",
       "criteria_notes": {
         "delivery": "irondefense+bodypress same-row usage",
-        "execution": "post_id=0.887 unboosted=0.557 delta=0.330 floor=0.843 bulk_crossings=6/24",
+        "execution": "post_id=0.893 unboosted=0.571 delta=0.323 floor=0.849 bulk_crossings=6/23",
         "payoff_move": "Body Press",
-        "payoff_coverage": "Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega)",
+        "payoff_coverage": "Body Press\u00d728; Earthquake\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega)",
         "calc_species": "Steelix",
-        "damage_score": "0.887",
-        "bulk_crossings": "6/24",
-        "sweep_ohko": "16/36",
-        "sweep_2hko": "32/36",
-        "survive_n": "19",
+        "damage_score": "0.893",
+        "bulk_crossings": "6/23",
+        "sweep_ohko": "14/32",
+        "sweep_2hko": "28/32",
+        "survive_n": "18",
         "survive_hp_mean": "0.84",
-        "survive_hp_min": "0.57"
+        "survive_hp_min": "0.57",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -1061,22 +1052,90 @@
         {
           "name": "Body Press + coverage",
           "criterion": "execution",
-          "purpose_claimed": "Body Press post-ID 0.887 (delta 0.330); Body Press\u00d731; Earthquake\u00d75 (Basculegion, Gholdengo, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=6/24"
+          "purpose_claimed": "Body Press post-ID 0.893 (delta 0.323); Body Press\u00d728; Earthquake\u00d74 (Basculegion, Sinistcha, Gengar-Mega, Froslass-Mega); bulk_crossings=6/23"
         }
       ],
-      "reasoning": "Acceptable: post-ID 0.887 delta=0.330 (floor 0.843); bulk_crossings=6/24",
+      "reasoning": "Acceptable: post-ID 0.893 delta=0.323 (floor 0.849); bulk_crossings=6/23",
       "change_reason": "usage discount demote / mech Excellent \u2192 Acceptable (showdown usage discounted (base 0.051% < 0.25\u00d7 mega 0.251%))",
       "reinforce_class": "",
       "excellence_basis": "usage_discounted"
+    },
+    {
+      "species": "Avalugg-Hisui",
+      "species_id": "avalugghisui",
+      "tier": "Acceptable",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.000 unboosted=0.000 delta=0.000 floor=0.849 bulk_crossings=0/0",
+        "payoff_move": "Body Press",
+        "calc_species": "Avalugg-Hisui",
+        "damage_score": "0.000",
+        "bulk_crossings": "0/0",
+        "sweep_ohko": "0/0",
+        "sweep_2hko": "0/0",
+        "survive_n": "0",
+        "survive_hp_mean": "n/a",
+        "survive_hp_min": "n/a",
+        "calc_error": "Rillaboom:unknown Champions item: Weakness Policy;Sneasler:unknown Champions item: Weakness Policy;Incineroar:unknown Champions item: Weakness Policy;Salamence-Mega:unknown Champions item: Weakness Policy;Rillaboom:unknown Champions item: Weakness Policy;Sneasler:unknown Champions item: Weakness Policy;Incineroar:unknown Champions item: Weakness Policy;Salamence-Mega:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.000 (delta 0.000); bulk_crossings=0/0"
+        }
+      ],
+      "reasoning": "Acceptable: post-ID 0.000 delta=0.000 (floor 0.849); bulk_crossings=0/0",
+      "change_reason": "def-payoff re-eval / tier 'Good' \u2192 'Acceptable' (score=0.000)",
+      "reinforce_class": "",
+      "excellence_basis": "acceptable_calc_body_press"
+    },
+    {
+      "species": "Mudsdale",
+      "species_id": "mudsdale",
+      "tier": "Acceptable",
+      "delivery_class": "move_setup",
+      "mechanism": "Iron Defense+Body Press",
+      "criteria_notes": {
+        "delivery": "irondefense+bodypress same-row usage",
+        "execution": "post_id=0.000 unboosted=0.000 delta=0.000 floor=0.849 bulk_crossings=0/0",
+        "payoff_move": "Body Press",
+        "calc_species": "Mudsdale",
+        "damage_score": "0.000",
+        "bulk_crossings": "0/0",
+        "sweep_ohko": "0/0",
+        "sweep_2hko": "0/0",
+        "survive_n": "0",
+        "survive_hp_mean": "n/a",
+        "survive_hp_min": "n/a",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Sneasler:unknown Champions item: Assault Vest;Incineroar:unknown Champions item: Assault Vest;Salamence-Mega:unknown Champions item: Assault Vest;Rillaboom:unknown Champions item: Assault Vest;Sneasler:unknown Champions item: Assault Vest;Incineroar:unknown Champions item: Assault Vest;Salamence-Mega:unknown Champions item: Assault Vest"
+      },
+      "claimed_traits": [
+        {
+          "name": "Iron Defense",
+          "criterion": "delivery",
+          "purpose_claimed": "+2 Def via irondefense"
+        },
+        {
+          "name": "Body Press",
+          "criterion": "execution",
+          "purpose_claimed": "Body Press post-ID 0.000 (delta 0.000); bulk_crossings=0/0"
+        }
+      ],
+      "reasoning": "Acceptable: post-ID 0.000 delta=0.000 (floor 0.849); bulk_crossings=0/0",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "acceptable_calc_body_press"
     }
   ],
   "considered_rejected": [
-    {
-      "species": "Appletun",
-      "species_id": "appletun",
-      "reason": "learnset has irondefense+bodypress but same usage row does not list both",
-      "change_reason": null
-    },
     {
       "species": "Blastoise-Mega",
       "species_id": "blastoisemega",

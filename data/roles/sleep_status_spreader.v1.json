@@ -1,7 +1,7 @@
 {
   "category": "sleep_status_spreader",
   "condition": "",
-  "built_at": "2026-10-20T20:06:34.287829+00:00",
+  "built_at": "2026-12-16T07:45:48.589335+00:00",
   "sub_criteria": {
     "kind": "sleep_status_spreader",
     "condition": "",
@@ -27,6 +27,7 @@
       "Milotic",
       "Musharna",
       "Ninetales",
+      "Ninetales-Alola",
       "Persian",
       "Politoed",
       "Roserade",
@@ -55,23 +56,23 @@
     "delivery availability: spore learners_in_pool=0 (catalog accuracy=100)",
     "spore reliability class ABSENT from current legal pool (ADR-019 entire-class gap)",
     "delivery availability: yawn learners_in_pool=47 (catalog accuracy=100)",
-    "Showdown attribution (Gallade/Gallade-Mega): mega usage_pct=0.166 base=1.236; stone-heuristic fallback unused",
-    "Showdown attribution (Swampert/Swampert-Mega): mega usage_pct=3.625 base=0.387; stone-heuristic fallback unused",
-    "Showdown attribution (Venusaur/Venusaur-Mega): mega usage_pct=0.637 base=2.208; stone-heuristic fallback unused",
-    "Showdown attribution (Malamar/Malamar-Mega): mega usage_pct=0.346 base=0.300; stone-heuristic fallback unused",
+    "Showdown attribution (Gengar/Gengar-Mega): mega usage_pct=4.754 base=0.227; stone-heuristic fallback unused",
     "Showdown attribution (Audino/Audino-Mega): mega usage_pct=0.107 base=0.179; stone-heuristic fallback unused",
-    "Showdown attribution (Emboar/Emboar-Mega): mega usage_pct=0.059 base=0.015; stone-heuristic fallback unused",
+    "Showdown attribution (Gardevoir/Gardevoir-Mega): mega usage_pct=8.968 base=0.217; stone-heuristic fallback unused",
+    "Showdown attribution (Delphox/Delphox-Mega): mega usage_pct=3.032 base=0.243; stone-heuristic fallback unused",
     "Showdown attribution (Camerupt/Camerupt-Mega): mega usage_pct=2.233 base=0.010; stone-heuristic fallback unused",
-    "Showdown attribution (Victreebel/Victreebel-Mega): mega usage_pct=0.082 base=0.013; stone-heuristic fallback unused",
-    "Showdown attribution (Pyroar/Pyroar-Mega): mega usage_pct=0.692 base=0.000; stone-heuristic fallback unused",
     "Showdown attribution (Blastoise/Blastoise-Mega): mega usage_pct=2.737 base=0.107; stone-heuristic fallback unused",
+    "Showdown attribution (Victreebel/Victreebel-Mega): mega usage_pct=0.082 base=0.013; stone-heuristic fallback unused",
+    "Showdown attribution (Slowbro/Slowbro-Mega): mega usage_pct=0.381 base=0.063; stone-heuristic fallback unused",
     "Showdown attribution (Chimecho/Chimecho-Mega): mega usage_pct=0.133 base=0.000; stone-heuristic fallback unused",
     "Showdown attribution (Altaria/Altaria-Mega): mega usage_pct=0.238 base=0.443; stone-heuristic fallback unused",
-    "Showdown attribution (Delphox/Delphox-Mega): mega usage_pct=3.032 base=0.243; stone-heuristic fallback unused",
-    "Showdown attribution (Clefable/Clefable-Mega): mega usage_pct=0.148 base=0.897; stone-heuristic fallback unused",
-    "Showdown attribution (Gardevoir/Gardevoir-Mega): mega usage_pct=8.968 base=0.217; stone-heuristic fallback unused",
-    "Showdown attribution (Gengar/Gengar-Mega): mega usage_pct=4.754 base=0.227; stone-heuristic fallback unused",
-    "Showdown attribution (Slowbro/Slowbro-Mega): mega usage_pct=0.381 base=0.063; stone-heuristic fallback unused"
+    "Showdown attribution (Emboar/Emboar-Mega): mega usage_pct=0.059 base=0.015; stone-heuristic fallback unused",
+    "Showdown attribution (Swampert/Swampert-Mega): mega usage_pct=3.625 base=0.387; stone-heuristic fallback unused",
+    "Showdown attribution (Gallade/Gallade-Mega): mega usage_pct=0.166 base=1.236; stone-heuristic fallback unused",
+    "Showdown attribution (Pyroar/Pyroar-Mega): mega usage_pct=0.692 base=0.000; stone-heuristic fallback unused",
+    "Showdown attribution (Venusaur/Venusaur-Mega): mega usage_pct=0.637 base=2.208; stone-heuristic fallback unused",
+    "Showdown attribution (Malamar/Malamar-Mega): mega usage_pct=0.346 base=0.300; stone-heuristic fallback unused",
+    "Showdown attribution (Clefable/Clefable-Mega): mega usage_pct=0.148 base=0.897; stone-heuristic fallback unused"
   ],
   "candidates": [
     {
@@ -389,6 +390,55 @@
         },
         {
           "name": "Will-O-Wisp",
+          "criterion": "secondary_role",
+          "purpose_claimed": "other-directed support stacking"
+        }
+      ],
+      "reasoning": "Hypnosis clears Acceptable (pathway=P3, basis=pushup_bare_hypnosis, usage_proven=True).",
+      "change_reason": null,
+      "reinforce_class": "none",
+      "excellence_basis": "pushup_bare_hypnosis"
+    },
+    {
+      "species": "Ninetales-Alola",
+      "species_id": "ninetalesalola",
+      "tier": "Acceptable",
+      "delivery_class": "sleep_p3",
+      "mechanism": "Hypnosis",
+      "criteria_notes": {
+        "delivery": "bare hypnosis",
+        "execution": "bare hypnosis; Spe 109 \u2265 100; bulk HP+Def+SpD=248 (miss-insurance; acc\u224860%); accuracy_abil=['none']; trap=['none']; speed_abil=['none']; coil_learnset=False; coil_usage=False",
+        "secondary_role": "Aurora Veil, Encore",
+        "usage_proven": "True",
+        "usage_source": "champions",
+        "verified_secondary": "True",
+        "excellent_secondary": "False",
+        "pathway": "P3",
+        "pathway_rank": "3",
+        "effective_rank": "2",
+        "spore_absent_pushup": "True",
+        "primary_move": "hypnosis",
+        "spe_applies": "True",
+        "spe": "109",
+        "spe_ok": "True",
+        "speed_abilities": "none",
+        "eff_accuracy": "60",
+        "kit_sweep": "accuracy_abil=['none']; trap=['none']; speed_abil=['none']; coil_learnset=False; coil_usage=False",
+        "attribution": "none"
+      },
+      "claimed_traits": [
+        {
+          "name": "Hypnosis",
+          "criterion": "delivery",
+          "purpose_claimed": "inflict sleep on an opposing Pok\u00e9mon"
+        },
+        {
+          "name": "Aurora Veil",
+          "criterion": "secondary_role",
+          "purpose_claimed": "other-directed support stacking"
+        },
+        {
+          "name": "Encore",
           "criterion": "secondary_role",
           "purpose_claimed": "other-directed support stacking"
         }
@@ -864,7 +914,7 @@
         "execution": "bare hypnosis; Spe 65 < 100 and no speed-boosting ability \u2014 demote one rank on imperfect immediate pathways (P2/P3); bulk HP+Def+SpD=250 (miss-insurance; acc\u224860%); accuracy_abil=['none']; trap=['none']; speed_abil=['none']; coil_learnset=False; coil_usage=False",
         "secondary_role": "Trick Room, Light Screen, Reflect, Thunder Wave",
         "usage_proven": "True",
-        "usage_source": "showdown",
+        "usage_source": "champions",
         "verified_secondary": "True",
         "excellent_secondary": "True",
         "pathway": "P3",
@@ -1187,12 +1237,6 @@
     {
       "species": "Mr. Rime",
       "species_id": "mrrime",
-      "reason": "Hypnosis learnset (bare hypnosis) but no usage evidence of sleep delivery and no pathway-matched reinforce",
-      "change_reason": null
-    },
-    {
-      "species": "Ninetales-Alola",
-      "species_id": "ninetalesalola",
       "reason": "Hypnosis learnset (bare hypnosis) but no usage evidence of sleep delivery and no pathway-matched reinforce",
       "change_reason": null
     },

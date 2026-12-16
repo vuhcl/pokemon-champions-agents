@@ -1,7 +1,7 @@
 {
   "category": "dragon_dance_attacker",
   "condition": "",
-  "built_at": "2026-10-20T20:06:34.301923+00:00",
+  "built_at": "2026-12-16T07:45:48.599184+00:00",
   "sub_criteria": {
     "kind": "offense_speed_setup",
     "condition": "",
@@ -15,21 +15,22 @@
   },
   "tiers": {
     "Excellent": [
-      "Feraligatr-Mega",
-      "Charizard-Mega-X"
+      "Charizard-Mega-X",
+      "Feraligatr-Mega"
     ],
     "Good": [
-      "Tyrantrum",
+      "Baxcalibur-Mega",
       "Tyranitar-Mega",
+      "Tyrantrum",
       "Feraligatr",
       "Dragonite",
-      "Baxcalibur-Mega",
       "Gyarados-Mega",
       "Tyranitar",
       "Flapple",
       "Scrafty",
       "Scrafty-Mega",
-      "Aerodactyl-Mega"
+      "Aerodactyl-Mega",
+      "Dragapult"
     ],
     "Acceptable": [
       "Baxcalibur",
@@ -39,27 +40,111 @@
   "notes": [
     "exact Status self-boost {'atk': 1, 'spe': 1} \u2192 dragondance; no SD Branch A/B OR-gate",
     "Spe stage is setup-turn self-solve \u2014 rank on +1 Atk payoff only",
-    "threat_panel=showdown>=4.52%/15game n=36 pair=top1-partner (Rillaboom/Miracle Seed+Sneasler/White Herb, Sneasler/White Herb+Rillaboom/Miracle Seed, Incineroar/Sitrus Berry+Rillaboom/Miracle Seed, Salamence-Mega/Salamencite+Rillaboom/Miracle Seed, Indeedee-F/Rocky Helmet+Sneasler/White Herb, Kingambit/Chople Berry+Sneasler/White Herb, Golisopod-Mega/Golisopite+Pelipper/Focus Sash, Basculegion/Choice Scarf+Sneasler/White Herb, Farigiraf/Sitrus Berry+Rillaboom/Miracle Seed, Gholdengo/Life Orb+Rillaboom/Miracle Seed, Pelipper/Focus Sash+Golisopod-Mega/Golisopite, Archaludon/Leftovers+Pelipper/Focus Sash, Milotic/Leftovers+Sneasler/White Herb, Raichu-Mega-Y/Raichunite Y+Rillaboom/Miracle Seed, Arcanine-Hisui/Focus Sash+Rillaboom/Miracle Seed, Charizard-Mega-Y/Charizardite Y+Garchomp/Life Orb, Gardevoir-Mega/Gardevoirite+Sneasler/White Herb, Whimsicott/Focus Sash+Basculegion/Choice Scarf, Sinistcha/Sitrus Berry+Incineroar/Sitrus Berry, Floette-Mega/Floettite+Rillaboom/Miracle Seed, Volcarona/Rocky Helmet+Rillaboom/Miracle Seed, Sylveon/Fairy Feather+Rillaboom/Miracle Seed, Garchomp/Life Orb+Charizard-Mega-Y/Charizardite Y, Garchomp-Mega-Z/Garchompite Z+Sneasler/White Herb, Indeedee/Choice Scarf+Sneasler/White Herb, Tyranitar-Mega/Tyranitarite+Excadrill/Focus Sash, Armarouge/Life Orb+Indeedee-F/Rocky Helmet, Politoed/Sitrus Berry+Golisopod-Mega/Golisopite, Staraptor-Mega/Staraptite+Kingambit/Chople Berry, Metagross-Mega/Metagrossite+Salamence-Mega/Salamencite, Excadrill/Focus Sash+Tyranitar-Mega/Tyranitarite, Torkoal/Charcoal+Indeedee-F/Rocky Helmet, Grimmsnarl/Light Clay+Pelipper/Focus Sash, Lucario-Mega-Z/Lucarionite Z+Rillaboom/Miracle Seed, Gengar-Mega/Gengarite+Incineroar/Sitrus Berry, Froslass-Mega/Froslassite+Sneasler/White Herb)",
+    "threat_panel=showdown>=4.52%/15game n=36 pair=top1-partner (Rillaboom/Assault Vest+Sneasler/White Herb, Sneasler/White Herb+Rillaboom/Assault Vest, Incineroar/Sitrus Berry+Rillaboom/Assault Vest, Salamence-Mega/Salamencite+Rillaboom/Assault Vest, Indeedee-F/Rocky Helmet+Sneasler/White Herb, Kingambit/Life Orb+Sneasler/White Herb, Golisopod-Mega/Golisopite+Pelipper/Focus Sash, Basculegion/Choice Scarf+Sneasler/White Herb, Farigiraf/Sitrus Berry+Rillaboom/Assault Vest, Gholdengo/Choice Specs+Rillaboom/Assault Vest, Pelipper/Focus Sash+Golisopod-Mega/Golisopite, Archaludon/Assault Vest+Pelipper/Focus Sash, Milotic/Leftovers+Sneasler/White Herb, Raichu-Mega-Y/Raichunite Y+Rillaboom/Assault Vest, Arcanine-Hisui/Focus Sash+Rillaboom/Assault Vest, Charizard-Mega-Y/Charizardite Y+Garchomp/Life Orb, Gardevoir-Mega/Gardevoirite+Sneasler/White Herb, Whimsicott/Focus Sash+Basculegion/Choice Scarf, Sinistcha/Sitrus Berry+Incineroar/Sitrus Berry, Floette-Mega/Floettite+Rillaboom/Assault Vest, Volcarona/Leftovers+Rillaboom/Assault Vest, Sylveon/Fairy Feather+Rillaboom/Assault Vest, Garchomp/Life Orb+Charizard-Mega-Y/Charizardite Y, Garchomp-Mega-Z/Garchompite Z+Sneasler/White Herb, Indeedee/Choice Scarf+Sneasler/White Herb, Tyranitar-Mega/Tyranitarite+Excadrill/Focus Sash, Armarouge/Weakness Policy+Indeedee-F/Rocky Helmet, Politoed/Sitrus Berry+Golisopod-Mega/Golisopite, Staraptor-Mega/Staraptite+Kingambit/Life Orb, Metagross-Mega/Metagrossite+Salamence-Mega/Salamencite, Excadrill/Focus Sash+Tyranitar-Mega/Tyranitarite, Torkoal/Charcoal+Indeedee-F/Rocky Helmet, Grimmsnarl/Light Clay+Pelipper/Focus Sash, Lucario-Mega-Z/Lucarionite Z+Rillaboom/Assault Vest, Gengar-Mega/Gengarite+Incineroar/Sitrus Berry, Froslass-Mega/Froslassite+Sneasler/White Herb)",
     "threat_panel_builds=cbd-first; showdown only for mega/base gap or missing CBD",
     "payoff=per-defender best kit damaging move (KO-bin then weighted frac); zeros kept in mean; no usage-bag search; sweep_ohko=best-move OHKO rate; debuff_surv n=defenders whose chosen mid has self Def/SpD drops",
     "spe_crossings=not-faster\u2192faster after int(unboosted*1.5); turn-order diagnostic only; k/n_relevant",
     "Showdown attribution (Drampa/Drampa-Mega): mega usage_pct=0.385 base=0.216; stone-heuristic fallback unused",
-    "Showdown attribution (Steelix/Steelix-Mega): mega usage_pct=0.251 base=0.051; stone-heuristic fallback unused",
-    "Showdown attribution (Gyarados/Gyarados-Mega): mega usage_pct=0.420 base=0.234; stone-heuristic fallback unused",
-    "Showdown attribution (Salamence/Salamence-Mega): mega usage_pct=24.843 base=0.392; stone-heuristic fallback unused",
-    "Showdown attribution (Altaria/Altaria-Mega): mega usage_pct=0.238 base=0.443; stone-heuristic fallback unused",
     "Showdown attribution (Sceptile/Sceptile-Mega): mega usage_pct=0.408 base=0.069; stone-heuristic fallback unused",
-    "Showdown attribution (Aerodactyl/Aerodactyl-Mega): mega usage_pct=1.412 base=1.656; stone-heuristic fallback unused",
-    "Showdown attribution (Scrafty/Scrafty-Mega): mega usage_pct=0.520 base=0.249; stone-heuristic fallback unused",
     "Showdown attribution (Tyranitar/Tyranitar-Mega): mega usage_pct=6.729 base=2.244; stone-heuristic fallback unused",
+    "Showdown attribution (Steelix/Steelix-Mega): mega usage_pct=0.251 base=0.051; stone-heuristic fallback unused",
+    "Showdown attribution (Altaria/Altaria-Mega): mega usage_pct=0.238 base=0.443; stone-heuristic fallback unused",
+    "Showdown attribution (Salamence/Salamence-Mega): mega usage_pct=24.843 base=0.392; stone-heuristic fallback unused",
     "Showdown attribution (Feraligatr/Feraligatr-Mega): mega usage_pct=0.179 base=0.051; stone-heuristic fallback unused",
     "Showdown attribution (Baxcalibur/Baxcalibur-Mega): mega usage_pct=4.113 base=0.733; stone-heuristic fallback unused",
+    "Showdown attribution (Gyarados/Gyarados-Mega): mega usage_pct=0.420 base=0.234; stone-heuristic fallback unused",
     "Showdown attribution (Dragonite/Dragonite-Mega): mega usage_pct=2.712 base=1.031; stone-heuristic fallback unused",
-    "Excellent damage floor = 2nd-highest \u00d7 0.95 \u2192 1.061 (top: Charizard-Mega-X=1.146, Feraligatr-Mega=1.117)",
-    "Acceptable floor = Excellent floor \u00d7 0.7 \u2192 0.743",
+    "Showdown attribution (Aerodactyl/Aerodactyl-Mega): mega usage_pct=1.412 base=1.656; stone-heuristic fallback unused",
+    "Showdown attribution (Scrafty/Scrafty-Mega): mega usage_pct=0.520 base=0.249; stone-heuristic fallback unused",
+    "Excellent damage floor = 2nd-highest \u00d7 0.95 \u2192 1.065 (top: Charizard-Mega-X=1.160, Feraligatr-Mega=1.121)",
+    "Acceptable floor = Excellent floor \u00d7 0.7 \u2192 0.746",
     "sweep_ohko=outgoing OHKO k/n vs panel (unscaled max-roll); survive_hp=mean/min remain on outsped-and-survive (n_surv=0 \u2192 n/a); display only \u2014 within-tier sort stays crossings"
   ],
   "candidates": [
+    {
+      "species": "Charizard-Mega-X",
+      "species_id": "charizardmegax",
+      "tier": "Excellent",
+      "delivery_class": "move_setup",
+      "mechanism": "Dragon Dance",
+      "criteria_notes": {
+        "delivery": "move-based setup (usage-proven)",
+        "execution": "damage_score=1.160 floor=1.065 priority_or_spe_ok spe_crossings=16/32",
+        "payoff_moves": [
+          "dragonclaw",
+          "flareblitz"
+        ],
+        "payoff_targets": {
+          "dragonclaw": [
+            "Sneasler+Rillaboom",
+            "Incineroar+Rillaboom",
+            "Salamence-Mega+Rillaboom",
+            "Basculegion+Sneasler",
+            "Pelipper+Golisopod-Mega",
+            "Milotic+Sneasler",
+            "Raichu-Mega-Y+Rillaboom",
+            "Arcanine-Hisui+Rillaboom",
+            "Charizard-Mega-Y+Garchomp",
+            "Garchomp+Charizard-Mega-Y",
+            "Garchomp-Mega-Z+Sneasler",
+            "Indeedee+Sneasler",
+            "Tyranitar-Mega+Excadrill",
+            "Politoed+Golisopod-Mega",
+            "Torkoal+Indeedee-F",
+            "Gengar-Mega+Incineroar",
+            "Froslass-Mega+Sneasler"
+          ],
+          "flareblitz": [
+            "Indeedee-F+Sneasler",
+            "Kingambit+Sneasler",
+            "Golisopod-Mega+Pelipper",
+            "Farigiraf+Rillaboom",
+            "Gardevoir-Mega+Sneasler",
+            "Whimsicott+Basculegion",
+            "Sinistcha+Incineroar",
+            "Floette-Mega+Rillaboom",
+            "Volcarona+Rillaboom",
+            "Sylveon+Rillaboom",
+            "Staraptor-Mega+Kingambit",
+            "Metagross-Mega+Salamence-Mega",
+            "Excadrill+Tyranitar-Mega",
+            "Grimmsnarl+Pelipper",
+            "Lucario-Mega-Z+Rillaboom"
+          ]
+        },
+        "calc_species": "Charizard-Mega-X",
+        "spe_note": "priority_or_spe_ok",
+        "damage_score": "1.160",
+        "spe_crossings": "16/32",
+        "sweep_ohko": "27/32",
+        "sweep_2hko": "32/32",
+        "survive_n": "0",
+        "survive_hp_mean": "n/a",
+        "survive_hp_min": "n/a",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Dragon Dance",
+          "criterion": "delivery",
+          "purpose_claimed": "setup via dragondance (+1 atk)"
+        },
+        {
+          "name": "Dragon Claw",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 1.160 vs panel; 17 defender(s); spe_crossings=16/32"
+        },
+        {
+          "name": "Flare Blitz",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 1.160 vs panel; 15 defender(s); spe_crossings=16/32"
+        }
+      ],
+      "reasoning": "Excellent: calc 1.160 (floor 1.065); priority_or_spe_ok; spe_crossings=16/32",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "calc_payoff"
+    },
     {
       "species": "Feraligatr-Mega",
       "species_id": "feraligatrmega",
@@ -68,21 +153,19 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=1.117 floor=1.061 priority_or_spe_ok spe_crossings=16/36",
+        "execution": "damage_score=1.121 floor=1.065 priority_or_spe_ok spe_crossings=15/32",
         "payoff_moves": [
           "doubleedge",
           "liquidation"
         ],
         "payoff_targets": {
           "doubleedge": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Salamence-Mega+Rillaboom",
             "Indeedee-F+Sneasler",
             "Basculegion+Sneasler",
             "Farigiraf+Rillaboom",
             "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
             "Milotic+Sneasler",
             "Raichu-Mega-Y+Rillaboom",
             "Arcanine-Hisui+Rillaboom",
@@ -92,7 +175,6 @@
             "Garchomp+Charizard-Mega-Y",
             "Garchomp-Mega-Z+Sneasler",
             "Indeedee+Sneasler",
-            "Armarouge+Indeedee-F",
             "Politoed+Golisopod-Mega",
             "Staraptor-Mega+Kingambit",
             "Gengar-Mega+Incineroar",
@@ -102,7 +184,6 @@
             "Incineroar+Rillaboom",
             "Kingambit+Sneasler",
             "Golisopod-Mega+Pelipper",
-            "Gholdengo+Rillaboom",
             "Gardevoir-Mega+Sneasler",
             "Whimsicott+Basculegion",
             "Floette-Mega+Rillaboom",
@@ -117,13 +198,14 @@
         },
         "calc_species": "Feraligatr-Mega",
         "spe_note": "priority_or_spe_ok",
-        "damage_score": "1.117",
-        "spe_crossings": "16/36",
-        "sweep_ohko": "29/36",
-        "sweep_2hko": "36/36",
+        "damage_score": "1.121",
+        "spe_crossings": "15/32",
+        "sweep_ohko": "26/32",
+        "sweep_2hko": "32/32",
         "survive_n": "4",
         "survive_hp_mean": "0.16",
-        "survive_hp_min": "0.00"
+        "survive_hp_min": "0.00",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -134,469 +216,18 @@
         {
           "name": "Double-Edge",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.117 vs panel; 22 defender(s); spe_crossings=16/36"
+          "purpose_claimed": "calc damage fraction 1.121 vs panel; 19 defender(s); spe_crossings=15/32"
         },
         {
           "name": "Liquidation",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.117 vs panel; 14 defender(s); spe_crossings=16/36"
+          "purpose_claimed": "calc damage fraction 1.121 vs panel; 13 defender(s); spe_crossings=15/32"
         }
       ],
-      "reasoning": "Excellent: calc 1.117 (floor 1.061); priority_or_spe_ok; spe_crossings=16/36",
+      "reasoning": "Excellent: calc 1.121 (floor 1.065); priority_or_spe_ok; spe_crossings=15/32",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "calc_payoff"
-    },
-    {
-      "species": "Charizard-Mega-X",
-      "species_id": "charizardmegax",
-      "tier": "Excellent",
-      "delivery_class": "move_setup",
-      "mechanism": "Dragon Dance",
-      "criteria_notes": {
-        "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=1.146 floor=1.061 priority_or_spe_ok spe_crossings=15/36",
-        "payoff_moves": [
-          "dragonclaw",
-          "flareblitz"
-        ],
-        "payoff_targets": {
-          "flareblitz": [
-            "Rillaboom+Sneasler",
-            "Indeedee-F+Sneasler",
-            "Kingambit+Sneasler",
-            "Golisopod-Mega+Pelipper",
-            "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
-            "Archaludon+Pelipper",
-            "Gardevoir-Mega+Sneasler",
-            "Whimsicott+Basculegion",
-            "Sinistcha+Incineroar",
-            "Floette-Mega+Rillaboom",
-            "Volcarona+Rillaboom",
-            "Sylveon+Rillaboom",
-            "Staraptor-Mega+Kingambit",
-            "Metagross-Mega+Salamence-Mega",
-            "Excadrill+Tyranitar-Mega",
-            "Grimmsnarl+Pelipper",
-            "Lucario-Mega-Z+Rillaboom"
-          ],
-          "dragonclaw": [
-            "Sneasler+Rillaboom",
-            "Incineroar+Rillaboom",
-            "Salamence-Mega+Rillaboom",
-            "Basculegion+Sneasler",
-            "Pelipper+Golisopod-Mega",
-            "Milotic+Sneasler",
-            "Raichu-Mega-Y+Rillaboom",
-            "Arcanine-Hisui+Rillaboom",
-            "Charizard-Mega-Y+Garchomp",
-            "Garchomp+Charizard-Mega-Y",
-            "Garchomp-Mega-Z+Sneasler",
-            "Indeedee+Sneasler",
-            "Tyranitar-Mega+Excadrill",
-            "Armarouge+Indeedee-F",
-            "Politoed+Golisopod-Mega",
-            "Torkoal+Indeedee-F",
-            "Gengar-Mega+Incineroar",
-            "Froslass-Mega+Sneasler"
-          ]
-        },
-        "calc_species": "Charizard-Mega-X",
-        "spe_note": "priority_or_spe_ok",
-        "damage_score": "1.146",
-        "spe_crossings": "15/36",
-        "sweep_ohko": "29/36",
-        "sweep_2hko": "36/36",
-        "survive_n": "0",
-        "survive_hp_mean": "n/a",
-        "survive_hp_min": "n/a"
-      },
-      "claimed_traits": [
-        {
-          "name": "Dragon Dance",
-          "criterion": "delivery",
-          "purpose_claimed": "setup via dragondance (+1 atk)"
-        },
-        {
-          "name": "Dragon Claw",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.146 vs panel; 18 defender(s); spe_crossings=15/36"
-        },
-        {
-          "name": "Flare Blitz",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.146 vs panel; 18 defender(s); spe_crossings=15/36"
-        }
-      ],
-      "reasoning": "Excellent: calc 1.146 (floor 1.061); priority_or_spe_ok; spe_crossings=15/36",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "calc_payoff"
-    },
-    {
-      "species": "Tyrantrum",
-      "species_id": "tyrantrum",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Dragon Dance",
-      "criteria_notes": {
-        "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=0.956 floor=1.061 slow_no_priority spe=71 spe_crossings=17/36",
-        "payoff_moves": [
-          "crunch",
-          "headsmash",
-          "rockslide",
-          "icefang"
-        ],
-        "payoff_targets": {
-          "headsmash": [
-            "Rillaboom+Sneasler",
-            "Sneasler+Rillaboom",
-            "Incineroar+Rillaboom",
-            "Kingambit+Sneasler",
-            "Golisopod-Mega+Pelipper",
-            "Milotic+Sneasler",
-            "Floette-Mega+Rillaboom",
-            "Sylveon+Rillaboom",
-            "Tyranitar-Mega+Excadrill",
-            "Politoed+Golisopod-Mega",
-            "Torkoal+Indeedee-F",
-            "Grimmsnarl+Pelipper"
-          ],
-          "icefang": [
-            "Salamence-Mega+Rillaboom",
-            "Whimsicott+Basculegion",
-            "Garchomp+Charizard-Mega-Y",
-            "Garchomp-Mega-Z+Sneasler",
-            "Staraptor-Mega+Kingambit"
-          ],
-          "crunch": [
-            "Indeedee-F+Sneasler",
-            "Basculegion+Sneasler",
-            "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
-            "Raichu-Mega-Y+Rillaboom",
-            "Gardevoir-Mega+Sneasler",
-            "Sinistcha+Incineroar",
-            "Indeedee+Sneasler",
-            "Armarouge+Indeedee-F",
-            "Metagross-Mega+Salamence-Mega",
-            "Excadrill+Tyranitar-Mega",
-            "Gengar-Mega+Incineroar"
-          ],
-          "rockslide": [
-            "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
-            "Arcanine-Hisui+Rillaboom",
-            "Charizard-Mega-Y+Garchomp",
-            "Volcarona+Rillaboom",
-            "Lucario-Mega-Z+Rillaboom",
-            "Froslass-Mega+Sneasler"
-          ]
-        },
-        "calc_species": "Tyrantrum",
-        "spe_note": "slow_no_priority spe=71",
-        "damage_score": "0.956",
-        "spe_crossings": "17/36",
-        "sweep_ohko": "29/36",
-        "sweep_2hko": "33/36",
-        "survive_n": "4",
-        "survive_hp_mean": "0.35",
-        "survive_hp_min": "0.06"
-      },
-      "claimed_traits": [
-        {
-          "name": "Dragon Dance",
-          "criterion": "delivery",
-          "purpose_claimed": "setup via dragondance (+1 atk)"
-        },
-        {
-          "name": "Crunch",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.956 vs panel; 12 defender(s); spe_crossings=17/36"
-        },
-        {
-          "name": "Head Smash",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.956 vs panel; 12 defender(s); spe_crossings=17/36"
-        },
-        {
-          "name": "Rock Slide",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.956 vs panel; 7 defender(s); spe_crossings=17/36"
-        },
-        {
-          "name": "Ice Fang",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.956 vs panel; 5 defender(s); spe_crossings=17/36"
-        }
-      ],
-      "reasoning": "Good: calc 0.956 (floor 1.061); slow_no_priority spe=71; spe_crossings=17/36",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_payoff"
-    },
-    {
-      "species": "Tyranitar-Mega",
-      "species_id": "tyranitarmega",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Dragon Dance",
-      "criteria_notes": {
-        "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=0.949 floor=1.061 slow_no_priority spe=71 spe_crossings=17/36",
-        "payoff_moves": [
-          "knockoff",
-          "rockslide"
-        ],
-        "payoff_targets": {
-          "knockoff": [
-            "Rillaboom+Sneasler",
-            "Sneasler+Rillaboom",
-            "Indeedee-F+Sneasler",
-            "Kingambit+Sneasler",
-            "Basculegion+Sneasler",
-            "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
-            "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
-            "Milotic+Sneasler",
-            "Raichu-Mega-Y+Rillaboom",
-            "Arcanine-Hisui+Rillaboom",
-            "Gardevoir-Mega+Sneasler",
-            "Sinistcha+Incineroar",
-            "Garchomp+Charizard-Mega-Y",
-            "Garchomp-Mega-Z+Sneasler",
-            "Indeedee+Sneasler",
-            "Armarouge+Indeedee-F",
-            "Politoed+Golisopod-Mega",
-            "Metagross-Mega+Salamence-Mega",
-            "Excadrill+Tyranitar-Mega",
-            "Gengar-Mega+Incineroar",
-            "Froslass-Mega+Sneasler"
-          ],
-          "rockslide": [
-            "Incineroar+Rillaboom",
-            "Salamence-Mega+Rillaboom",
-            "Golisopod-Mega+Pelipper",
-            "Charizard-Mega-Y+Garchomp",
-            "Whimsicott+Basculegion",
-            "Floette-Mega+Rillaboom",
-            "Volcarona+Rillaboom",
-            "Sylveon+Rillaboom",
-            "Tyranitar-Mega+Excadrill",
-            "Staraptor-Mega+Kingambit",
-            "Torkoal+Indeedee-F",
-            "Grimmsnarl+Pelipper",
-            "Lucario-Mega-Z+Rillaboom"
-          ]
-        },
-        "calc_species": "Tyranitar-Mega",
-        "spe_note": "slow_no_priority spe=71",
-        "damage_score": "0.949",
-        "spe_crossings": "17/36",
-        "sweep_ohko": "18/36",
-        "sweep_2hko": "32/36",
-        "survive_n": "5",
-        "survive_hp_mean": "0.63",
-        "survive_hp_min": "0.32"
-      },
-      "claimed_traits": [
-        {
-          "name": "Dragon Dance",
-          "criterion": "delivery",
-          "purpose_claimed": "setup via dragondance (+1 atk)"
-        },
-        {
-          "name": "Knock Off",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.949 vs panel; 23 defender(s); spe_crossings=17/36"
-        },
-        {
-          "name": "Rock Slide",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.949 vs panel; 13 defender(s); spe_crossings=17/36"
-        }
-      ],
-      "reasoning": "Good: calc 0.949 (floor 1.061); slow_no_priority spe=71; spe_crossings=17/36",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_payoff"
-    },
-    {
-      "species": "Feraligatr",
-      "species_id": "feraligatr",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Dragon Dance",
-      "criteria_notes": {
-        "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=1.038 floor=1.061 priority_or_spe_ok spe_crossings=16/36",
-        "payoff_moves": [
-          "liquidation",
-          "icepunch"
-        ],
-        "payoff_targets": {
-          "icepunch": [
-            "Rillaboom+Sneasler",
-            "Salamence-Mega+Rillaboom",
-            "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
-            "Raichu-Mega-Y+Rillaboom",
-            "Whimsicott+Basculegion",
-            "Sinistcha+Incineroar",
-            "Garchomp+Charizard-Mega-Y",
-            "Garchomp-Mega-Z+Sneasler",
-            "Indeedee+Sneasler",
-            "Staraptor-Mega+Kingambit"
-          ],
-          "liquidation": [
-            "Sneasler+Rillaboom",
-            "Incineroar+Rillaboom",
-            "Indeedee-F+Sneasler",
-            "Kingambit+Sneasler",
-            "Golisopod-Mega+Pelipper",
-            "Basculegion+Sneasler",
-            "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
-            "Milotic+Sneasler",
-            "Arcanine-Hisui+Rillaboom",
-            "Charizard-Mega-Y+Garchomp",
-            "Gardevoir-Mega+Sneasler",
-            "Floette-Mega+Rillaboom",
-            "Volcarona+Rillaboom",
-            "Sylveon+Rillaboom",
-            "Tyranitar-Mega+Excadrill",
-            "Armarouge+Indeedee-F",
-            "Politoed+Golisopod-Mega",
-            "Metagross-Mega+Salamence-Mega",
-            "Excadrill+Tyranitar-Mega",
-            "Torkoal+Indeedee-F",
-            "Grimmsnarl+Pelipper",
-            "Lucario-Mega-Z+Rillaboom",
-            "Gengar-Mega+Incineroar",
-            "Froslass-Mega+Sneasler"
-          ]
-        },
-        "calc_species": "Feraligatr",
-        "spe_note": "priority_or_spe_ok",
-        "damage_score": "1.038",
-        "spe_crossings": "16/36",
-        "sweep_ohko": "25/36",
-        "sweep_2hko": "34/36",
-        "survive_n": "3",
-        "survive_hp_mean": "0.38",
-        "survive_hp_min": "0.29"
-      },
-      "claimed_traits": [
-        {
-          "name": "Dragon Dance",
-          "criterion": "delivery",
-          "purpose_claimed": "setup via dragondance (+1 atk)"
-        },
-        {
-          "name": "Liquidation",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.038 vs panel; 25 defender(s); spe_crossings=16/36"
-        },
-        {
-          "name": "Ice Punch",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.038 vs panel; 11 defender(s); spe_crossings=16/36"
-        }
-      ],
-      "reasoning": "Good: calc 1.038 (floor 1.061); priority_or_spe_ok; spe_crossings=16/36",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_payoff"
-    },
-    {
-      "species": "Dragonite",
-      "species_id": "dragonite",
-      "tier": "Good",
-      "delivery_class": "move_setup",
-      "mechanism": "Dragon Dance",
-      "criteria_notes": {
-        "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=0.880 floor=1.061 priority_or_spe_ok spe_crossings=16/36",
-        "payoff_moves": [
-          "dragonclaw",
-          "extremespeed"
-        ],
-        "payoff_targets": {
-          "dragonclaw": [
-            "Rillaboom+Sneasler",
-            "Sneasler+Rillaboom",
-            "Incineroar+Rillaboom",
-            "Salamence-Mega+Rillaboom",
-            "Indeedee-F+Sneasler",
-            "Kingambit+Sneasler",
-            "Golisopod-Mega+Pelipper",
-            "Basculegion+Sneasler",
-            "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
-            "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
-            "Milotic+Sneasler",
-            "Raichu-Mega-Y+Rillaboom",
-            "Arcanine-Hisui+Rillaboom",
-            "Charizard-Mega-Y+Garchomp",
-            "Sinistcha+Incineroar",
-            "Volcarona+Rillaboom",
-            "Garchomp+Charizard-Mega-Y",
-            "Garchomp-Mega-Z+Sneasler",
-            "Indeedee+Sneasler",
-            "Tyranitar-Mega+Excadrill",
-            "Armarouge+Indeedee-F",
-            "Politoed+Golisopod-Mega",
-            "Staraptor-Mega+Kingambit",
-            "Metagross-Mega+Salamence-Mega",
-            "Excadrill+Tyranitar-Mega",
-            "Torkoal+Indeedee-F",
-            "Lucario-Mega-Z+Rillaboom",
-            "Gengar-Mega+Incineroar",
-            "Froslass-Mega+Sneasler"
-          ],
-          "extremespeed": [
-            "Gardevoir-Mega+Sneasler",
-            "Whimsicott+Basculegion",
-            "Floette-Mega+Rillaboom",
-            "Sylveon+Rillaboom",
-            "Grimmsnarl+Pelipper"
-          ]
-        },
-        "calc_species": "Dragonite",
-        "spe_note": "priority_or_spe_ok",
-        "damage_score": "0.880",
-        "spe_crossings": "16/36",
-        "sweep_ohko": "14/36",
-        "sweep_2hko": "32/36",
-        "survive_n": "4",
-        "survive_hp_mean": "0.40",
-        "survive_hp_min": "0.18"
-      },
-      "claimed_traits": [
-        {
-          "name": "Dragon Dance",
-          "criterion": "delivery",
-          "purpose_claimed": "setup via dragondance (+1 atk)"
-        },
-        {
-          "name": "Dragon Claw",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.880 vs panel; 31 defender(s); spe_crossings=16/36"
-        },
-        {
-          "name": "Extreme Speed",
-          "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.880 vs panel; 5 defender(s); spe_crossings=16/36"
-        }
-      ],
-      "reasoning": "Good: calc 0.880 (floor 1.061); priority_or_spe_ok; spe_crossings=16/36",
-      "change_reason": null,
-      "reinforce_class": "",
-      "excellence_basis": "good_calc_payoff"
     },
     {
       "species": "Baxcalibur-Mega",
@@ -606,7 +237,7 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=1.050 floor=1.061 priority_or_spe_ok spe_crossings=15/36",
+        "execution": "damage_score=1.061 floor=1.065 priority_or_spe_ok spe_crossings=16/32",
         "payoff_moves": [
           "glaiverush",
           "iciclecrash",
@@ -614,7 +245,6 @@
         ],
         "payoff_targets": {
           "glaiverush": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Incineroar+Rillaboom",
             "Salamence-Mega+Rillaboom",
@@ -623,9 +253,7 @@
             "Golisopod-Mega+Pelipper",
             "Basculegion+Sneasler",
             "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
             "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
             "Milotic+Sneasler",
             "Raichu-Mega-Y+Rillaboom",
             "Arcanine-Hisui+Rillaboom",
@@ -635,7 +263,6 @@
             "Garchomp-Mega-Z+Sneasler",
             "Indeedee+Sneasler",
             "Tyranitar-Mega+Excadrill",
-            "Armarouge+Indeedee-F",
             "Politoed+Golisopod-Mega",
             "Staraptor-Mega+Kingambit",
             "Metagross-Mega+Salamence-Mega",
@@ -658,13 +285,14 @@
         },
         "calc_species": "Baxcalibur-Mega",
         "spe_note": "priority_or_spe_ok",
-        "damage_score": "1.050",
-        "spe_crossings": "15/36",
-        "sweep_ohko": "27/36",
-        "sweep_2hko": "34/36",
+        "damage_score": "1.061",
+        "spe_crossings": "16/32",
+        "sweep_ohko": "25/32",
+        "sweep_2hko": "30/32",
         "survive_n": "0",
         "survive_hp_mean": "n/a",
-        "survive_hp_min": "n/a"
+        "survive_hp_min": "n/a",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -675,20 +303,372 @@
         {
           "name": "Glaive Rush",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.050 vs panel; 29 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 1.061 vs panel; 25 defender(s); spe_crossings=16/32"
         },
         {
           "name": "Icicle Crash",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.050 vs panel; 6 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 1.061 vs panel; 6 defender(s); spe_crossings=16/32"
         },
         {
           "name": "Ice Shard",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.050 vs panel; 1 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 1.061 vs panel; 1 defender(s); spe_crossings=16/32"
         }
       ],
-      "reasoning": "Good: calc 1.050 (floor 1.061); priority_or_spe_ok; spe_crossings=15/36",
+      "reasoning": "Good: calc 1.061 (floor 1.065); priority_or_spe_ok; spe_crossings=16/32",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_payoff"
+    },
+    {
+      "species": "Tyranitar-Mega",
+      "species_id": "tyranitarmega",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Dragon Dance",
+      "criteria_notes": {
+        "delivery": "move-based setup (usage-proven)",
+        "execution": "damage_score=0.934 floor=1.065 slow_no_priority spe=71 spe_crossings=16/32",
+        "payoff_moves": [
+          "knockoff",
+          "rockslide"
+        ],
+        "payoff_targets": {
+          "knockoff": [
+            "Sneasler+Rillaboom",
+            "Indeedee-F+Sneasler",
+            "Kingambit+Sneasler",
+            "Basculegion+Sneasler",
+            "Farigiraf+Rillaboom",
+            "Pelipper+Golisopod-Mega",
+            "Milotic+Sneasler",
+            "Raichu-Mega-Y+Rillaboom",
+            "Arcanine-Hisui+Rillaboom",
+            "Gardevoir-Mega+Sneasler",
+            "Sinistcha+Incineroar",
+            "Garchomp+Charizard-Mega-Y",
+            "Garchomp-Mega-Z+Sneasler",
+            "Indeedee+Sneasler",
+            "Politoed+Golisopod-Mega",
+            "Metagross-Mega+Salamence-Mega",
+            "Excadrill+Tyranitar-Mega",
+            "Lucario-Mega-Z+Rillaboom",
+            "Gengar-Mega+Incineroar",
+            "Froslass-Mega+Sneasler"
+          ],
+          "rockslide": [
+            "Incineroar+Rillaboom",
+            "Salamence-Mega+Rillaboom",
+            "Golisopod-Mega+Pelipper",
+            "Charizard-Mega-Y+Garchomp",
+            "Whimsicott+Basculegion",
+            "Floette-Mega+Rillaboom",
+            "Volcarona+Rillaboom",
+            "Sylveon+Rillaboom",
+            "Tyranitar-Mega+Excadrill",
+            "Staraptor-Mega+Kingambit",
+            "Torkoal+Indeedee-F",
+            "Grimmsnarl+Pelipper"
+          ]
+        },
+        "calc_species": "Tyranitar-Mega",
+        "spe_note": "slow_no_priority spe=71",
+        "damage_score": "0.934",
+        "spe_crossings": "16/32",
+        "sweep_ohko": "16/32",
+        "sweep_2hko": "28/32",
+        "survive_n": "5",
+        "survive_hp_mean": "0.63",
+        "survive_hp_min": "0.32",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Dragon Dance",
+          "criterion": "delivery",
+          "purpose_claimed": "setup via dragondance (+1 atk)"
+        },
+        {
+          "name": "Knock Off",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.934 vs panel; 20 defender(s); spe_crossings=16/32"
+        },
+        {
+          "name": "Rock Slide",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.934 vs panel; 12 defender(s); spe_crossings=16/32"
+        }
+      ],
+      "reasoning": "Good: calc 0.934 (floor 1.065); slow_no_priority spe=71; spe_crossings=16/32",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_payoff"
+    },
+    {
+      "species": "Tyrantrum",
+      "species_id": "tyrantrum",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Dragon Dance",
+      "criteria_notes": {
+        "delivery": "move-based setup (usage-proven)",
+        "execution": "damage_score=0.898 floor=1.065 slow_no_priority spe=71 spe_crossings=16/32",
+        "payoff_moves": [
+          "headsmash",
+          "icefang",
+          "rockslide",
+          "psychicfangs"
+        ],
+        "payoff_targets": {
+          "psychicfangs": [
+            "Sneasler+Rillaboom",
+            "Staraptor-Mega+Kingambit",
+            "Lucario-Mega-Z+Rillaboom",
+            "Gengar-Mega+Incineroar"
+          ],
+          "headsmash": [
+            "Incineroar+Rillaboom",
+            "Indeedee-F+Sneasler",
+            "Kingambit+Sneasler",
+            "Golisopod-Mega+Pelipper",
+            "Basculegion+Sneasler",
+            "Farigiraf+Rillaboom",
+            "Milotic+Sneasler",
+            "Raichu-Mega-Y+Rillaboom",
+            "Gardevoir-Mega+Sneasler",
+            "Floette-Mega+Rillaboom",
+            "Sylveon+Rillaboom",
+            "Tyranitar-Mega+Excadrill",
+            "Politoed+Golisopod-Mega",
+            "Torkoal+Indeedee-F",
+            "Grimmsnarl+Pelipper"
+          ],
+          "icefang": [
+            "Salamence-Mega+Rillaboom",
+            "Whimsicott+Basculegion",
+            "Sinistcha+Incineroar",
+            "Garchomp+Charizard-Mega-Y",
+            "Garchomp-Mega-Z+Sneasler",
+            "Indeedee+Sneasler",
+            "Excadrill+Tyranitar-Mega"
+          ],
+          "rockslide": [
+            "Pelipper+Golisopod-Mega",
+            "Arcanine-Hisui+Rillaboom",
+            "Charizard-Mega-Y+Garchomp",
+            "Volcarona+Rillaboom",
+            "Metagross-Mega+Salamence-Mega",
+            "Froslass-Mega+Sneasler"
+          ]
+        },
+        "calc_species": "Tyrantrum",
+        "spe_note": "slow_no_priority spe=71",
+        "damage_score": "0.898",
+        "spe_crossings": "16/32",
+        "sweep_ohko": "25/32",
+        "sweep_2hko": "30/32",
+        "survive_n": "4",
+        "survive_hp_mean": "0.27",
+        "survive_hp_min": "0.00",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Dragon Dance",
+          "criterion": "delivery",
+          "purpose_claimed": "setup via dragondance (+1 atk)"
+        },
+        {
+          "name": "Head Smash",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.898 vs panel; 15 defender(s); spe_crossings=16/32"
+        },
+        {
+          "name": "Ice Fang",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.898 vs panel; 7 defender(s); spe_crossings=16/32"
+        },
+        {
+          "name": "Rock Slide",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.898 vs panel; 6 defender(s); spe_crossings=16/32"
+        },
+        {
+          "name": "Psychic Fangs",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.898 vs panel; 4 defender(s); spe_crossings=16/32"
+        }
+      ],
+      "reasoning": "Good: calc 0.898 (floor 1.065); slow_no_priority spe=71; spe_crossings=16/32",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_payoff"
+    },
+    {
+      "species": "Feraligatr",
+      "species_id": "feraligatr",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Dragon Dance",
+      "criteria_notes": {
+        "delivery": "move-based setup (usage-proven)",
+        "execution": "damage_score=1.043 floor=1.065 priority_or_spe_ok spe_crossings=15/32",
+        "payoff_moves": [
+          "liquidation",
+          "icepunch"
+        ],
+        "payoff_targets": {
+          "liquidation": [
+            "Sneasler+Rillaboom",
+            "Incineroar+Rillaboom",
+            "Indeedee-F+Sneasler",
+            "Kingambit+Sneasler",
+            "Golisopod-Mega+Pelipper",
+            "Basculegion+Sneasler",
+            "Farigiraf+Rillaboom",
+            "Milotic+Sneasler",
+            "Arcanine-Hisui+Rillaboom",
+            "Charizard-Mega-Y+Garchomp",
+            "Gardevoir-Mega+Sneasler",
+            "Floette-Mega+Rillaboom",
+            "Volcarona+Rillaboom",
+            "Sylveon+Rillaboom",
+            "Tyranitar-Mega+Excadrill",
+            "Politoed+Golisopod-Mega",
+            "Metagross-Mega+Salamence-Mega",
+            "Excadrill+Tyranitar-Mega",
+            "Torkoal+Indeedee-F",
+            "Grimmsnarl+Pelipper",
+            "Lucario-Mega-Z+Rillaboom",
+            "Gengar-Mega+Incineroar",
+            "Froslass-Mega+Sneasler"
+          ],
+          "icepunch": [
+            "Salamence-Mega+Rillaboom",
+            "Pelipper+Golisopod-Mega",
+            "Raichu-Mega-Y+Rillaboom",
+            "Whimsicott+Basculegion",
+            "Sinistcha+Incineroar",
+            "Garchomp+Charizard-Mega-Y",
+            "Garchomp-Mega-Z+Sneasler",
+            "Indeedee+Sneasler",
+            "Staraptor-Mega+Kingambit"
+          ]
+        },
+        "calc_species": "Feraligatr",
+        "spe_note": "priority_or_spe_ok",
+        "damage_score": "1.043",
+        "spe_crossings": "15/32",
+        "sweep_ohko": "22/32",
+        "sweep_2hko": "31/32",
+        "survive_n": "3",
+        "survive_hp_mean": "0.38",
+        "survive_hp_min": "0.29",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Dragon Dance",
+          "criterion": "delivery",
+          "purpose_claimed": "setup via dragondance (+1 atk)"
+        },
+        {
+          "name": "Liquidation",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 1.043 vs panel; 23 defender(s); spe_crossings=15/32"
+        },
+        {
+          "name": "Ice Punch",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 1.043 vs panel; 9 defender(s); spe_crossings=15/32"
+        }
+      ],
+      "reasoning": "Good: calc 1.043 (floor 1.065); priority_or_spe_ok; spe_crossings=15/32",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_payoff"
+    },
+    {
+      "species": "Dragonite",
+      "species_id": "dragonite",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Dragon Dance",
+      "criteria_notes": {
+        "delivery": "move-based setup (usage-proven)",
+        "execution": "damage_score=0.905 floor=1.065 priority_or_spe_ok spe_crossings=15/32",
+        "payoff_moves": [
+          "dragonclaw",
+          "extremespeed"
+        ],
+        "payoff_targets": {
+          "dragonclaw": [
+            "Sneasler+Rillaboom",
+            "Incineroar+Rillaboom",
+            "Salamence-Mega+Rillaboom",
+            "Indeedee-F+Sneasler",
+            "Kingambit+Sneasler",
+            "Golisopod-Mega+Pelipper",
+            "Basculegion+Sneasler",
+            "Farigiraf+Rillaboom",
+            "Pelipper+Golisopod-Mega",
+            "Milotic+Sneasler",
+            "Raichu-Mega-Y+Rillaboom",
+            "Arcanine-Hisui+Rillaboom",
+            "Charizard-Mega-Y+Garchomp",
+            "Sinistcha+Incineroar",
+            "Volcarona+Rillaboom",
+            "Garchomp+Charizard-Mega-Y",
+            "Garchomp-Mega-Z+Sneasler",
+            "Indeedee+Sneasler",
+            "Tyranitar-Mega+Excadrill",
+            "Politoed+Golisopod-Mega",
+            "Staraptor-Mega+Kingambit",
+            "Metagross-Mega+Salamence-Mega",
+            "Excadrill+Tyranitar-Mega",
+            "Torkoal+Indeedee-F",
+            "Lucario-Mega-Z+Rillaboom",
+            "Gengar-Mega+Incineroar",
+            "Froslass-Mega+Sneasler"
+          ],
+          "extremespeed": [
+            "Gardevoir-Mega+Sneasler",
+            "Whimsicott+Basculegion",
+            "Floette-Mega+Rillaboom",
+            "Sylveon+Rillaboom",
+            "Grimmsnarl+Pelipper"
+          ]
+        },
+        "calc_species": "Dragonite",
+        "spe_note": "priority_or_spe_ok",
+        "damage_score": "0.905",
+        "spe_crossings": "15/32",
+        "sweep_ohko": "14/32",
+        "sweep_2hko": "28/32",
+        "survive_n": "4",
+        "survive_hp_mean": "0.40",
+        "survive_hp_min": "0.18",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Dragon Dance",
+          "criterion": "delivery",
+          "purpose_claimed": "setup via dragondance (+1 atk)"
+        },
+        {
+          "name": "Dragon Claw",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.905 vs panel; 27 defender(s); spe_crossings=15/32"
+        },
+        {
+          "name": "Extreme Speed",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.905 vs panel; 5 defender(s); spe_crossings=15/32"
+        }
+      ],
+      "reasoning": "Good: calc 0.905 (floor 1.065); priority_or_spe_ok; spe_crossings=15/32",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_payoff"
@@ -701,36 +681,12 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=1.001 floor=1.061 slow_no_priority spe=81 spe_crossings=15/36",
+        "execution": "damage_score=1.010 floor=1.065 slow_no_priority spe=81 spe_crossings=14/32",
         "payoff_moves": [
           "crunch",
           "waterfall"
         ],
         "payoff_targets": {
-          "crunch": [
-            "Rillaboom+Sneasler",
-            "Salamence-Mega+Rillaboom",
-            "Indeedee-F+Sneasler",
-            "Golisopod-Mega+Pelipper",
-            "Basculegion+Sneasler",
-            "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
-            "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
-            "Milotic+Sneasler",
-            "Raichu-Mega-Y+Rillaboom",
-            "Gardevoir-Mega+Sneasler",
-            "Whimsicott+Basculegion",
-            "Sinistcha+Incineroar",
-            "Garchomp+Charizard-Mega-Y",
-            "Garchomp-Mega-Z+Sneasler",
-            "Indeedee+Sneasler",
-            "Armarouge+Indeedee-F",
-            "Politoed+Golisopod-Mega",
-            "Metagross-Mega+Salamence-Mega",
-            "Gengar-Mega+Incineroar",
-            "Froslass-Mega+Sneasler"
-          ],
           "waterfall": [
             "Sneasler+Rillaboom",
             "Incineroar+Rillaboom",
@@ -746,17 +702,38 @@
             "Torkoal+Indeedee-F",
             "Grimmsnarl+Pelipper",
             "Lucario-Mega-Z+Rillaboom"
+          ],
+          "crunch": [
+            "Salamence-Mega+Rillaboom",
+            "Indeedee-F+Sneasler",
+            "Golisopod-Mega+Pelipper",
+            "Basculegion+Sneasler",
+            "Farigiraf+Rillaboom",
+            "Pelipper+Golisopod-Mega",
+            "Milotic+Sneasler",
+            "Raichu-Mega-Y+Rillaboom",
+            "Gardevoir-Mega+Sneasler",
+            "Whimsicott+Basculegion",
+            "Sinistcha+Incineroar",
+            "Garchomp+Charizard-Mega-Y",
+            "Garchomp-Mega-Z+Sneasler",
+            "Indeedee+Sneasler",
+            "Politoed+Golisopod-Mega",
+            "Metagross-Mega+Salamence-Mega",
+            "Gengar-Mega+Incineroar",
+            "Froslass-Mega+Sneasler"
           ]
         },
         "calc_species": "Gyarados-Mega",
         "spe_note": "slow_no_priority spe=81",
-        "damage_score": "1.001",
-        "spe_crossings": "15/36",
-        "sweep_ohko": "23/36",
-        "sweep_2hko": "35/36",
+        "damage_score": "1.010",
+        "spe_crossings": "14/32",
+        "sweep_ohko": "21/32",
+        "sweep_2hko": "31/32",
         "survive_n": "3",
         "survive_hp_mean": "0.52",
-        "survive_hp_min": "0.09"
+        "survive_hp_min": "0.09",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -767,15 +744,15 @@
         {
           "name": "Crunch",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.001 vs panel; 22 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 1.010 vs panel; 18 defender(s); spe_crossings=14/32"
         },
         {
           "name": "Waterfall",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.001 vs panel; 14 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 1.010 vs panel; 14 defender(s); spe_crossings=14/32"
         }
       ],
-      "reasoning": "Good: calc 1.001 (floor 1.061); slow_no_priority spe=81; spe_crossings=15/36",
+      "reasoning": "Good: calc 1.010 (floor 1.065); slow_no_priority spe=81; spe_crossings=14/32",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_payoff"
@@ -788,21 +765,18 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=0.839 floor=1.061 slow_no_priority spe=61 spe_crossings=14/36",
+        "execution": "damage_score=0.816 floor=1.065 slow_no_priority spe=61 spe_crossings=13/32",
         "payoff_moves": [
           "knockoff",
           "rockslide"
         ],
         "payoff_targets": {
           "knockoff": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Indeedee-F+Sneasler",
             "Kingambit+Sneasler",
             "Basculegion+Sneasler",
             "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
-            "Archaludon+Pelipper",
             "Milotic+Sneasler",
             "Raichu-Mega-Y+Rillaboom",
             "Gardevoir-Mega+Sneasler",
@@ -810,10 +784,10 @@
             "Garchomp+Charizard-Mega-Y",
             "Garchomp-Mega-Z+Sneasler",
             "Indeedee+Sneasler",
-            "Armarouge+Indeedee-F",
             "Politoed+Golisopod-Mega",
             "Metagross-Mega+Salamence-Mega",
             "Excadrill+Tyranitar-Mega",
+            "Lucario-Mega-Z+Rillaboom",
             "Gengar-Mega+Incineroar",
             "Froslass-Mega+Sneasler"
           ],
@@ -831,19 +805,19 @@
             "Tyranitar-Mega+Excadrill",
             "Staraptor-Mega+Kingambit",
             "Torkoal+Indeedee-F",
-            "Grimmsnarl+Pelipper",
-            "Lucario-Mega-Z+Rillaboom"
+            "Grimmsnarl+Pelipper"
           ]
         },
         "calc_species": "Tyranitar",
         "spe_note": "slow_no_priority spe=61",
-        "damage_score": "0.839",
-        "spe_crossings": "14/36",
-        "sweep_ohko": "15/36",
-        "sweep_2hko": "31/36",
+        "damage_score": "0.816",
+        "spe_crossings": "13/32",
+        "sweep_ohko": "13/32",
+        "sweep_2hko": "27/32",
         "survive_n": "7",
         "survive_hp_mean": "0.58",
-        "survive_hp_min": "0.20"
+        "survive_hp_min": "0.20",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -854,15 +828,15 @@
         {
           "name": "Knock Off",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.839 vs panel; 21 defender(s); spe_crossings=14/36"
+          "purpose_claimed": "calc damage fraction 0.816 vs panel; 18 defender(s); spe_crossings=13/32"
         },
         {
           "name": "Rock Slide",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.839 vs panel; 15 defender(s); spe_crossings=14/36"
+          "purpose_claimed": "calc damage fraction 0.816 vs panel; 14 defender(s); spe_crossings=13/32"
         }
       ],
-      "reasoning": "Good: calc 0.839 (floor 1.061); slow_no_priority spe=61; spe_crossings=14/36",
+      "reasoning": "Good: calc 0.816 (floor 1.065); slow_no_priority spe=61; spe_crossings=13/32",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_payoff"
@@ -875,7 +849,7 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=0.761 floor=1.061 priority_or_spe_ok spe_crossings=13/36",
+        "execution": "damage_score=0.772 floor=1.065 priority_or_spe_ok spe_crossings=12/32",
         "payoff_moves": [
           "gravapple",
           "dragonrush",
@@ -883,23 +857,19 @@
         ],
         "payoff_targets": {
           "dragonrush": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Incineroar+Rillaboom",
             "Salamence-Mega+Rillaboom",
-            "Archaludon+Pelipper",
             "Raichu-Mega-Y+Rillaboom",
             "Charizard-Mega-Y+Garchomp",
             "Volcarona+Rillaboom",
             "Garchomp-Mega-Z+Sneasler",
-            "Armarouge+Indeedee-F",
             "Staraptor-Mega+Kingambit",
             "Torkoal+Indeedee-F"
           ],
           "suckerpunch": [
             "Indeedee-F+Sneasler",
             "Golisopod-Mega+Pelipper",
-            "Gholdengo+Rillaboom",
             "Sinistcha+Incineroar",
             "Metagross-Mega+Salamence-Mega",
             "Gengar-Mega+Incineroar",
@@ -927,13 +897,14 @@
         },
         "calc_species": "Flapple",
         "spe_note": "priority_or_spe_ok",
-        "damage_score": "0.761",
-        "spe_crossings": "13/36",
-        "sweep_ohko": "27/36",
-        "sweep_2hko": "34/36",
+        "damage_score": "0.772",
+        "spe_crossings": "12/32",
+        "sweep_ohko": "24/32",
+        "sweep_2hko": "30/32",
         "survive_n": "3",
         "survive_hp_mean": "0.67",
-        "survive_hp_min": "0.35"
+        "survive_hp_min": "0.35",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -944,20 +915,20 @@
         {
           "name": "Grav Apple",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.761 vs panel; 17 defender(s); spe_crossings=13/36"
+          "purpose_claimed": "calc damage fraction 0.772 vs panel; 17 defender(s); spe_crossings=12/32"
         },
         {
           "name": "Dragon Rush",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.761 vs panel; 12 defender(s); spe_crossings=13/36"
+          "purpose_claimed": "calc damage fraction 0.772 vs panel; 9 defender(s); spe_crossings=12/32"
         },
         {
           "name": "Sucker Punch",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.761 vs panel; 7 defender(s); spe_crossings=13/36"
+          "purpose_claimed": "calc damage fraction 0.772 vs panel; 6 defender(s); spe_crossings=12/32"
         }
       ],
-      "reasoning": "Good: calc 0.761 (floor 1.061); priority_or_spe_ok; spe_crossings=13/36",
+      "reasoning": "Good: calc 0.772 (floor 1.065); priority_or_spe_ok; spe_crossings=12/32",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_payoff"
@@ -970,19 +941,17 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=0.836 floor=1.061 priority_or_spe_ok spe_crossings=11/36",
+        "execution": "damage_score=0.810 floor=1.065 priority_or_spe_ok spe_crossings=8/32",
         "payoff_moves": [
           "closecombat",
           "knockoff"
         ],
         "payoff_targets": {
           "closecombat": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Incineroar+Rillaboom",
             "Kingambit+Sneasler",
             "Golisopod-Mega+Pelipper",
-            "Archaludon+Pelipper",
             "Milotic+Sneasler",
             "Raichu-Mega-Y+Rillaboom",
             "Arcanine-Hisui+Rillaboom",
@@ -1005,13 +974,11 @@
             "Indeedee-F+Sneasler",
             "Basculegion+Sneasler",
             "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
             "Pelipper+Golisopod-Mega",
             "Charizard-Mega-Y+Garchomp",
             "Gardevoir-Mega+Sneasler",
             "Sinistcha+Incineroar",
             "Volcarona+Rillaboom",
-            "Armarouge+Indeedee-F",
             "Metagross-Mega+Salamence-Mega",
             "Gengar-Mega+Incineroar",
             "Froslass-Mega+Sneasler"
@@ -1019,14 +986,15 @@
         },
         "calc_species": "Scrafty",
         "spe_note": "priority_or_spe_ok",
-        "damage_score": "0.836",
-        "spe_crossings": "11/36",
-        "sweep_ohko": "17/36",
-        "sweep_2hko": "32/36",
+        "damage_score": "0.810",
+        "spe_crossings": "8/32",
+        "sweep_ohko": "14/32",
+        "sweep_2hko": "28/32",
         "survive_n": "9",
         "survive_hp_mean": "0.52",
         "survive_hp_min": "0.01",
-        "debuff_surv": "14/22"
+        "debuff_surv": "12/20",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -1037,15 +1005,15 @@
         {
           "name": "Close Combat",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.836 vs panel; 22 defender(s); spe_crossings=11/36"
+          "purpose_claimed": "calc damage fraction 0.810 vs panel; 20 defender(s); spe_crossings=8/32"
         },
         {
           "name": "Knock Off",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.836 vs panel; 14 defender(s); spe_crossings=11/36"
+          "purpose_claimed": "calc damage fraction 0.810 vs panel; 12 defender(s); spe_crossings=8/32"
         }
       ],
-      "reasoning": "Good: calc 0.836 (floor 1.061); priority_or_spe_ok; spe_crossings=11/36",
+      "reasoning": "Good: calc 0.810 (floor 1.065); priority_or_spe_ok; spe_crossings=8/32",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_payoff"
@@ -1058,19 +1026,17 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=1.013 floor=1.061 priority_or_spe_ok spe_crossings=10/36",
+        "execution": "damage_score=0.995 floor=1.065 priority_or_spe_ok spe_crossings=7/32",
         "payoff_moves": [
           "closecombat",
           "knockoff"
         ],
         "payoff_targets": {
           "closecombat": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Incineroar+Rillaboom",
             "Kingambit+Sneasler",
             "Golisopod-Mega+Pelipper",
-            "Archaludon+Pelipper",
             "Milotic+Sneasler",
             "Raichu-Mega-Y+Rillaboom",
             "Arcanine-Hisui+Rillaboom",
@@ -1093,13 +1059,11 @@
             "Indeedee-F+Sneasler",
             "Basculegion+Sneasler",
             "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
             "Pelipper+Golisopod-Mega",
             "Charizard-Mega-Y+Garchomp",
             "Gardevoir-Mega+Sneasler",
             "Sinistcha+Incineroar",
             "Volcarona+Rillaboom",
-            "Armarouge+Indeedee-F",
             "Metagross-Mega+Salamence-Mega",
             "Gengar-Mega+Incineroar",
             "Froslass-Mega+Sneasler"
@@ -1107,14 +1071,15 @@
         },
         "calc_species": "Scrafty-Mega",
         "spe_note": "priority_or_spe_ok",
-        "damage_score": "1.013",
-        "spe_crossings": "10/36",
-        "sweep_ohko": "22/36",
-        "sweep_2hko": "35/36",
+        "damage_score": "0.995",
+        "spe_crossings": "7/32",
+        "sweep_ohko": "19/32",
+        "sweep_2hko": "31/32",
         "survive_n": "6",
         "survive_hp_mean": "0.51",
         "survive_hp_min": "0.13",
-        "debuff_surv": "15/22"
+        "debuff_surv": "13/20",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -1125,15 +1090,15 @@
         {
           "name": "Close Combat",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.013 vs panel; 22 defender(s); spe_crossings=10/36"
+          "purpose_claimed": "calc damage fraction 0.995 vs panel; 20 defender(s); spe_crossings=7/32"
         },
         {
           "name": "Knock Off",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.013 vs panel; 14 defender(s); spe_crossings=10/36"
+          "purpose_claimed": "calc damage fraction 0.995 vs panel; 12 defender(s); spe_crossings=7/32"
         }
       ],
-      "reasoning": "Good: calc 1.013 (floor 1.061); priority_or_spe_ok; spe_crossings=10/36",
+      "reasoning": "Good: calc 0.995 (floor 1.065); priority_or_spe_ok; spe_crossings=7/32",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_payoff"
@@ -1146,21 +1111,19 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=0.870 floor=1.061 priority_or_spe_ok spe_crossings=1/36",
+        "execution": "damage_score=0.887 floor=1.065 priority_or_spe_ok spe_crossings=1/32",
         "payoff_moves": [
           "dualwingbeat",
           "rockslide"
         ],
         "payoff_targets": {
           "dualwingbeat": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Indeedee-F+Sneasler",
             "Kingambit+Sneasler",
             "Golisopod-Mega+Pelipper",
             "Basculegion+Sneasler",
             "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
             "Milotic+Sneasler",
             "Charizard-Mega-Y+Garchomp",
             "Gardevoir-Mega+Sneasler",
@@ -1184,24 +1147,23 @@
             "Incineroar+Rillaboom",
             "Salamence-Mega+Rillaboom",
             "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
             "Raichu-Mega-Y+Rillaboom",
             "Arcanine-Hisui+Rillaboom",
             "Tyranitar-Mega+Excadrill",
-            "Armarouge+Indeedee-F",
             "Metagross-Mega+Salamence-Mega",
             "Torkoal+Indeedee-F"
           ]
         },
         "calc_species": "Aerodactyl-Mega",
         "spe_note": "priority_or_spe_ok",
-        "damage_score": "0.870",
-        "spe_crossings": "1/36",
-        "sweep_ohko": "19/36",
-        "sweep_2hko": "32/36",
+        "damage_score": "0.887",
+        "spe_crossings": "1/32",
+        "sweep_ohko": "18/32",
+        "sweep_2hko": "29/32",
         "survive_n": "0",
         "survive_hp_mean": "n/a",
-        "survive_hp_min": "n/a"
+        "survive_hp_min": "n/a",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -1212,15 +1174,99 @@
         {
           "name": "Dual Wingbeat",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.870 vs panel; 26 defender(s); spe_crossings=1/36"
+          "purpose_claimed": "calc damage fraction 0.887 vs panel; 24 defender(s); spe_crossings=1/32"
         },
         {
           "name": "Rock Slide",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.870 vs panel; 10 defender(s); spe_crossings=1/36"
+          "purpose_claimed": "calc damage fraction 0.887 vs panel; 8 defender(s); spe_crossings=1/32"
         }
       ],
-      "reasoning": "Good: calc 0.870 (floor 1.061); priority_or_spe_ok; spe_crossings=1/36",
+      "reasoning": "Good: calc 0.887 (floor 1.065); priority_or_spe_ok; spe_crossings=1/32",
+      "change_reason": null,
+      "reinforce_class": "",
+      "excellence_basis": "good_calc_payoff"
+    },
+    {
+      "species": "Dragapult",
+      "species_id": "dragapult",
+      "tier": "Good",
+      "delivery_class": "move_setup",
+      "mechanism": "Dragon Dance",
+      "criteria_notes": {
+        "delivery": "move-based setup (usage-proven)",
+        "execution": "damage_score=0.806 floor=1.065 priority_or_spe_ok spe_crossings=0/0",
+        "payoff_moves": [
+          "dragondarts",
+          "uturn"
+        ],
+        "payoff_targets": {
+          "dragondarts": [
+            "Sneasler+Rillaboom",
+            "Incineroar+Rillaboom",
+            "Salamence-Mega+Rillaboom",
+            "Indeedee-F+Sneasler",
+            "Kingambit+Sneasler",
+            "Golisopod-Mega+Pelipper",
+            "Basculegion+Sneasler",
+            "Farigiraf+Rillaboom",
+            "Pelipper+Golisopod-Mega",
+            "Milotic+Sneasler",
+            "Raichu-Mega-Y+Rillaboom",
+            "Arcanine-Hisui+Rillaboom",
+            "Charizard-Mega-Y+Garchomp",
+            "Sinistcha+Incineroar",
+            "Volcarona+Rillaboom",
+            "Garchomp+Charizard-Mega-Y",
+            "Garchomp-Mega-Z+Sneasler",
+            "Indeedee+Sneasler",
+            "Tyranitar-Mega+Excadrill",
+            "Politoed+Golisopod-Mega",
+            "Staraptor-Mega+Kingambit",
+            "Metagross-Mega+Salamence-Mega",
+            "Excadrill+Tyranitar-Mega",
+            "Torkoal+Indeedee-F",
+            "Lucario-Mega-Z+Rillaboom",
+            "Gengar-Mega+Incineroar",
+            "Froslass-Mega+Sneasler"
+          ],
+          "uturn": [
+            "Gardevoir-Mega+Sneasler",
+            "Whimsicott+Basculegion",
+            "Floette-Mega+Rillaboom",
+            "Sylveon+Rillaboom",
+            "Grimmsnarl+Pelipper"
+          ]
+        },
+        "calc_species": "Dragapult",
+        "spe_note": "priority_or_spe_ok",
+        "damage_score": "0.806",
+        "spe_crossings": "0/0",
+        "sweep_ohko": "12/32",
+        "sweep_2hko": "26/32",
+        "survive_n": "0",
+        "survive_hp_mean": "n/a",
+        "survive_hp_min": "n/a",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
+      },
+      "claimed_traits": [
+        {
+          "name": "Dragon Dance",
+          "criterion": "delivery",
+          "purpose_claimed": "setup via dragondance (+1 atk)"
+        },
+        {
+          "name": "Dragon Darts",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.806 vs panel; 27 defender(s); spe_crossings=0/0"
+        },
+        {
+          "name": "U-turn",
+          "criterion": "execution",
+          "purpose_claimed": "calc damage fraction 0.806 vs panel; 5 defender(s); spe_crossings=0/0"
+        }
+      ],
+      "reasoning": "Good: calc 0.806 (floor 1.065); priority_or_spe_ok; spe_crossings=0/0",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "good_calc_payoff"
@@ -1233,7 +1279,7 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=1.092 floor=1.061 priority_or_spe_ok spe_crossings=15/36",
+        "execution": "damage_score=1.097 floor=1.065 priority_or_spe_ok spe_crossings=16/32",
         "payoff_moves": [
           "glaiverush",
           "iciclecrash",
@@ -1241,7 +1287,6 @@
         ],
         "payoff_targets": {
           "glaiverush": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Incineroar+Rillaboom",
             "Salamence-Mega+Rillaboom",
@@ -1250,9 +1295,7 @@
             "Golisopod-Mega+Pelipper",
             "Basculegion+Sneasler",
             "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
             "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
             "Milotic+Sneasler",
             "Raichu-Mega-Y+Rillaboom",
             "Arcanine-Hisui+Rillaboom",
@@ -1262,7 +1305,6 @@
             "Garchomp-Mega-Z+Sneasler",
             "Indeedee+Sneasler",
             "Tyranitar-Mega+Excadrill",
-            "Armarouge+Indeedee-F",
             "Politoed+Golisopod-Mega",
             "Staraptor-Mega+Kingambit",
             "Metagross-Mega+Salamence-Mega",
@@ -1285,13 +1327,14 @@
         },
         "calc_species": "Baxcalibur",
         "spe_note": "priority_or_spe_ok",
-        "damage_score": "1.092",
-        "spe_crossings": "15/36",
-        "sweep_ohko": "31/36",
-        "sweep_2hko": "35/36",
+        "damage_score": "1.097",
+        "spe_crossings": "16/32",
+        "sweep_ohko": "28/32",
+        "sweep_2hko": "31/32",
         "survive_n": "0",
         "survive_hp_mean": "n/a",
-        "survive_hp_min": "n/a"
+        "survive_hp_min": "n/a",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -1302,20 +1345,20 @@
         {
           "name": "Glaive Rush",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.092 vs panel; 29 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 1.097 vs panel; 25 defender(s); spe_crossings=16/32"
         },
         {
           "name": "Icicle Crash",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.092 vs panel; 6 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 1.097 vs panel; 6 defender(s); spe_crossings=16/32"
         },
         {
           "name": "Ice Shard",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 1.092 vs panel; 1 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 1.097 vs panel; 1 defender(s); spe_crossings=16/32"
         }
       ],
-      "reasoning": "Acceptable: calc 1.092 (floor 1.061); priority_or_spe_ok; spe_crossings=15/36",
+      "reasoning": "Acceptable: calc 1.097 (floor 1.065); priority_or_spe_ok; spe_crossings=16/32",
       "change_reason": "usage discount demote / mech Excellent \u2192 Acceptable (showdown usage discounted (base 0.733% < 0.25\u00d7 mega 4.113%))",
       "reinforce_class": "",
       "excellence_basis": "usage_discounted"
@@ -1328,13 +1371,12 @@
       "mechanism": "Dragon Dance",
       "criteria_notes": {
         "delivery": "move-based setup (usage-proven)",
-        "execution": "damage_score=0.723 floor=1.061 slow_no_priority spe=81 spe_crossings=15/36",
+        "execution": "damage_score=0.736 floor=1.065 slow_no_priority spe=81 spe_crossings=15/32",
         "payoff_moves": [
           "waterfall"
         ],
         "payoff_targets": {
           "waterfall": [
-            "Rillaboom+Sneasler",
             "Sneasler+Rillaboom",
             "Incineroar+Rillaboom",
             "Salamence-Mega+Rillaboom",
@@ -1343,9 +1385,7 @@
             "Golisopod-Mega+Pelipper",
             "Basculegion+Sneasler",
             "Farigiraf+Rillaboom",
-            "Gholdengo+Rillaboom",
             "Pelipper+Golisopod-Mega",
-            "Archaludon+Pelipper",
             "Milotic+Sneasler",
             "Raichu-Mega-Y+Rillaboom",
             "Arcanine-Hisui+Rillaboom",
@@ -1360,7 +1400,6 @@
             "Garchomp-Mega-Z+Sneasler",
             "Indeedee+Sneasler",
             "Tyranitar-Mega+Excadrill",
-            "Armarouge+Indeedee-F",
             "Politoed+Golisopod-Mega",
             "Staraptor-Mega+Kingambit",
             "Metagross-Mega+Salamence-Mega",
@@ -1374,13 +1413,14 @@
         },
         "calc_species": "Gyarados",
         "spe_note": "slow_no_priority spe=81",
-        "damage_score": "0.723",
-        "spe_crossings": "15/36",
-        "sweep_ohko": "13/36",
-        "sweep_2hko": "24/36",
+        "damage_score": "0.736",
+        "spe_crossings": "15/32",
+        "sweep_ohko": "12/32",
+        "sweep_2hko": "22/32",
         "survive_n": "3",
         "survive_hp_mean": "0.47",
-        "survive_hp_min": "0.27"
+        "survive_hp_min": "0.27",
+        "calc_error": "Rillaboom:unknown Champions item: Assault Vest;Gholdengo:unknown Champions item: Choice Specs;Archaludon:unknown Champions item: Assault Vest;Armarouge:unknown Champions item: Weakness Policy"
       },
       "claimed_traits": [
         {
@@ -1391,10 +1431,10 @@
         {
           "name": "Waterfall",
           "criterion": "execution",
-          "purpose_claimed": "calc damage fraction 0.723 vs panel; 36 defender(s); spe_crossings=15/36"
+          "purpose_claimed": "calc damage fraction 0.736 vs panel; 32 defender(s); spe_crossings=15/32"
         }
       ],
-      "reasoning": "Acceptable: calc 0.723 (floor 1.061); slow_no_priority spe=81; spe_crossings=15/36",
+      "reasoning": "Acceptable: calc 0.736 (floor 1.065); slow_no_priority spe=81; spe_crossings=15/32",
       "change_reason": null,
       "reinforce_class": "",
       "excellence_basis": "acceptable_calc_payoff"
@@ -1429,12 +1469,6 @@
       "species": "Charizard-Mega-Y",
       "species_id": "charizardmegay",
       "reason": "learnset has dragondance but no usage evidence of the setup move",
-      "change_reason": null
-    },
-    {
-      "species": "Dragapult",
-      "species_id": "dragapult",
-      "reason": "no kit damaging payoff converting the boosted offense stat",
       "change_reason": null
     },
     {
